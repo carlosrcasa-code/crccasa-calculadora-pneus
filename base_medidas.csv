@@ -1,367 +1,365 @@
-﻿id,medida,construcao,tecnologia,unidade_largura,largura_original,largura_mm,serie_efetiva,aro_pol,de_mm,circunferencia_mm,fonte_diametro,observacao
-1,8.3-10,Diagonal,Diagonal standard,pol,8.3,210.82,85.00142301489421,10,612.4,1923.9113410583893,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-2,8.3R10,Radial,Radial standard,pol,8.3,210.82,85.00142301489421,10,612.4,1923.9113410583893,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-10
-3,260/70R10,Radial,Radial métrico,mm,260,260,70,10,618,1941.5042599184922,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.3-10
-4,9.0/75R16,Radial,Radial standard com série,pol,9,228.6,75,16,749.3,2353.995375334832,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.00-16
-5,6.50-16,Diagonal,Diagonal standard,pol,6.5,165.1,107.38946093276802,16,761,2390.7520093818325,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base
-6,6.50R16,Radial,Radial standard,pol,6.5,165.1,107.38946093276802,16,761,2390.7520093818325,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 6.50-16
-7,8.3-16,Diagonal,Diagonal standard,pol,8.3,210.82,85.00142301489421,16,764.8,2402.6900614654737,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-8,8.3R16,Radial,Radial standard,pol,8.3,210.82,85.00142301489421,16,764.8,2402.6900614654737,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-16
-9,260/70R16,Radial,Radial métrico,mm,260,260,70,16,770.4,2420.2829803255763,Cálculo nominal teórico (explicit),Equivalência relacionada a 6.50-16
-10,280/70R16,Radial,Radial métrico,mm,280,280,70,16,798.4,2508.2475746260907,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-16
-11,7.50-16,Diagonal,Diagonal standard,pol,7.5,190.5,105.40682414698163,16,808,2538.406864100553,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base
-12,7.50R16,Radial,Radial standard,pol,7.5,190.5,105.40682414698163,16,808,2538.406864100553,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 7.50-16
-13,9.5-16,Diagonal,Diagonal standard,pol,9.5,241.29999999999998,84.99792789059263,16,816.6,2565.424560921425,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-14,9.5R16,Radial,Radial standard,pol,9.5,241.29999999999998,84.99792789059263,16,816.6,2565.424560921425,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-16
-15,320/65R16,Radial,Radial métrico,mm,320,320,65,16,822.4,2583.645798312246,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-16
-16,300/70R16,Radial,Radial métrico,mm,300,300,70,16,826.4,2596.212168926605,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-16
-17,11L-16,Diagonal,Diagonal L,pol,11,279.4,77.23693629205441,16,838,2632.6546437082466,"ALAPA cap. 7, PDF p. 182",Medida diagonal da tabela-base
-18,11LR16,Radial,Radial standard L,pol,11,279.4,77.23693629205441,16,838,2632.6546437082466,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11L-16
-19,280/70R18,Radial,Radial métrico,mm,280,280,70,18,849.2,2667.8404814284527,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-18
-20,8.00-20,Diagonal,Diagonal standard,pol,8,203.2,84.99015748031496,20,853.4,2681.0351705735293,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-21,8.00R20,Radial,Radial standard,pol,8,203.2,84.99015748031496,20,853.4,2681.0351705735293,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.00-20
-22,9.00-16,Diagonal,Radial métrico,mm,9,228.6,98.11898512685914,16,855,2686.061718819273,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base
-23,210/95R18,Radial,Radial métrico,mm,210,210,95,18,856.2,2689.831630003581,Cálculo nominal teórico (explicit),Medida diagonal da tabela-base
-24,300/65R18,Radial,Radial métrico,mm,300,300,65,18,847.2,2661.557296121273,Cálculo nominal teórico (explicit),Medida diagonal da tabela-base
-25,250/80R18,Radial,Radial métrico,mm,250,250,80,18,857.2,2692.973222657171,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-18
-26,8.00-18,Diagonal,Diagonal standard,pol,8,203.2,100.34448818897638,18,865,2717.4776453551713,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-27,8.00R18,Radial,Radial standard,pol,8,203.2,100.34448818897638,18,865,2717.4776453551713,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.00-18
-28,8.3-20,Diagonal,Diagonal standard,pol,8.3,210.82,85.00142301489421,20,866.4,2721.875875070197,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-29,8.3R20,Radial,Radial standard,pol,8.3,210.82,85.00142301489421,20,866.4,2721.875875070197,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-20
-30,9.5-18,Diagonal,Diagonal standard,pol,9.5,241.29999999999998,84.99792789059263,18,867.4,2725.0174677237865,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-31,9.5R18,Radial,Radial standard,pol,9.5,241.29999999999998,84.99792789059263,18,867.4,2725.0174677237865,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-18
-32,7.50-18,Diagonal,Diagonal standard,pol,7.5,190.5,108.60892388451444,18,871,2736.3272012767097,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base
-33,7.50R18,Radial,Radial standard,pol,7.5,190.5,108.60892388451444,18,871,2736.3272012767097,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 7.50-18
-34,260/70R20,Radial,Radial métrico,mm,260,260,70,20,872,2739.4687939302994,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.3-20
-35,260/80R18,Radial,Radial métrico,mm,260,260,80,18,873.2,2743.2387051146075,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.00-18
-36,320/65R18,Radial,Radial métrico,mm,320,320,65,18,873.2,2743.2387051146075,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-18
-37,300/70R18,Radial,Radial métrico,mm,300,300,70,18,877.2,2755.8050757289666,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-18
-38,10.5/80R18,Radial,Radial standard com série,pol,10.5,266.7,80,18,883.9,2776.853746508018,Cálculo nominal teórico (explicit),Equivalência relacionada a 10.5/80-18
-39,10.5/80-18,Diagonal,Diagonal com série,pol,10.5,266.7,80,18,885,2780.309498426967,"ALAPA cap. 7, PDF p. 194",Medida diagonal da tabela-base
-40,275/80R18,Radial,Radial métrico,mm,275,275,80,18,897.2,2818.6369288007627,Cálculo nominal teórico (explicit),Equivalência relacionada a 10.5-18
-41,340/65R18,Radial,Radial métrico,mm,340,340,65,18,899.2,2824.920114107942,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.5-18
-42,10.00-16,Diagonal,Diagonal standard,pol,10,254,98.34645669291339,16,906,2846.2829441523527,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base
-43,10.00R16,Radial,Radial standard,pol,10,254,98.34645669291339,16,906,2846.2829441523527,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 10.00-16
-44,10.5-18,Diagonal,Diagonal standard,pol,10.5,266.7,85.0018747656543,18,910.6,2860.7342703588656,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-45,10.5R18,Radial,Radial standard,pol,10.5,266.7,85.0018747656543,18,910.6,2860.7342703588656,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 10.5-18
-46,9.5-20,Diagonal,Diagonal standard,pol,9.5,241.29999999999998,84.99792789059263,20,918.2,2884.610374526148,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-47,9.5R20,Radial,Radial standard,pol,9.5,241.29999999999998,84.99792789059263,20,918.2,2884.610374526148,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-20
-48,260/80R20,Radial,Radial métrico,mm,260,260,80,20,924,2902.831611916969,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.00-20
-49,300/70R20,Radial,Radial métrico,mm,300,300,70,20,928,2915.397982531328,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-20
-50,275/80R20,Radial,Radial métrico,mm,275,275,80,20,948,2978.229835603124,Cálculo nominal teórico (explicit),Equivalência relacionada a 10.5-20
-51,320/70R20,Radial,Radial métrico,mm,320,320,70,20,956,3003.362576831842,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-20
-52,10.5-20,Diagonal,Diagonal standard,pol,10.5,266.7,85.00187476565429,20,961.4,3020.327177161227,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-53,10.5R20,Radial,Radial standard,pol,10.5,266.7,85.00187476565429,20,961.4,3020.327177161227,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 10.5-20
-54,280/85R20,Radial,Radial métrico,mm,280,280,85,20,984,3091.3271711323564,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-20
-55,12.5-18,Diagonal,Diagonal standard,pol,12.5,317.5,83.43307086614172,18,987,3100.751949093126,"ALAPA cap. 7, PDF p. 187 (tratado como 12.5/80-18)",Medida diagonal da tabela-base
-56,12.5R18,Radial,Radial standard,pol,12.5,317.5,83.43307086614172,18,987,3100.751949093126,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.5-18
-57,11.2-20,Diagonal,Diagonal standard,pol,11.2,284.47999999999996,84.99718785151858,20,991.6,3115.203275299639,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-58,11.2R20,Radial,Radial standard,pol,11.2,284.47999999999996,84.99718785151858,20,991.6,3115.203275299639,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-20
-59,8.3-24,Diagonal,Diagonal standard,pol,8.3,210.82,90.93065174082157,24,993,3119.601505014665,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-60,8.3R24,Radial,Radial standard,pol,8.3,210.82,90.93065174082157,24,993,3119.601505014665,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-24
-61,335/80R18,Radial,Radial métrico,mm,335,335,80,18,993.2,3120.2298235453827,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.5-18
-62,360/70R20,Radial,Radial métrico,mm,360,360,70,20,1012,3179.2917654328708,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-20
-63,380/70R20,Radial,Radial métrico,mm,380,380,70,20,1040,3267.2563597333847,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.5/80-20
-64,12.4-20,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491998984,20,1043.4,3277.9377747555905,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-65,12.4R20,Radial,Radial standard,pol,12.4,314.96,84.99491998984,20,1043.4,3277.9377747555905,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-20
-66,335/80R20,Radial,Radial métrico,mm,335,335,80,20,1044,3279.822730347744,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-24
-67,12.5-20,Diagonal,Diagonal standard,pol,12.5,317.5,85.00787401574802,20,1047.8,3291.760782431385,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-68,12.5R20,Radial,Radial standard,pol,12.5,317.5,85.00787401574802,20,1047.8,3291.760782431385,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.5-20
-69,9.5-24,Diagonal,Diagonal standard,pol,9.5,241.29999999999998,90.84127641939497,24,1048,3292.3891009621034,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-70,9.5R24,Radial,Radial standard,pol,9.5,241.29999999999998,90.84127641939497,24,1048,3292.3891009621034,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-24
-71,320/85R20,Radial,Radial métrico,mm,320,320,85,20,1052,3304.9554715764625,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-20
-72,420/65R20,Radial,Radial métrico,mm,420,420,65,20,1054,3311.238656883642,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24
-73,320/70R24,Radial,Radial métrico,mm,320,320,70,24,1057.6,3322.548390436565,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24
-74,375/75R20,Radial,Radial métrico,mm,375,375,75,20,1070.5,3363.0749356678734,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24
-75,405/70R20,Radial,Radial métrico,mm,405,405,70,20,1075,3377.2121026090276,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.5-20
-76,440/65R20,Radial,Radial métrico,mm,440,440,65,20,1080,3392.9200658769764,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-20
-77,280/85R24,Radial,Radial métrico,mm,280,280,85,24,1085.6,3410.512984737079,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24
-78,320/75R24,Radial,Radial métrico,mm,320,320,75,24,1089.6,3423.079355351438,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-24
-79,13.6-20,Diagonal,Diagonal standard,pol,13.6,345.44,84.99305233904586,20,1095.2,3440.6722742115417,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-80,13.6R20,Radial,Radial standard,pol,13.6,345.44,84.99305233904586,20,1095.2,3440.6722742115417,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-20
-81,14.5/80-20,Diagonal,Diagonal com série,pol,14.5,368.29999999999995,80,20,1097.3,3447.2696187840797,"Cálculo nominal teórico (explicit, relação 80.0)",Medida diagonal da tabela-base
-82,14.5/80R20,Radial,Radial standard com série,pol,14.5,368.29999999999995,80,20,1097.3,3447.2696187840797,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.5/80-20
-83,11.2-24,Diagonal,Diagonal standard,pol,11.2,284.47999999999996,86.71962879640049,24,1103,3465.176696909542,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-84,11.2R24,Radial,Radial standard,pol,11.2,284.47999999999996,86.71962879640049,24,1103,3465.176696909542,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-24
-85,360/70R24,Radial,Radial métrico,mm,360,360,70,24,1113.6,3498.4775790375934,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-24
-86,14.5-20,Diagonal,Diagonal standard,pol,14.5,368.29999999999995,84.99864241107792,20,1134.1,3562.880228436184,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-87,14.5R20,Radial,Radial standard,pol,14.5,368.29999999999995,84.99864241107792,20,1134.1,3562.880228436184,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.5-20
-88,14.9-20,Diagonal,Diagonal standard,pol,14.9,378.46,85.0023780584474,20,1151.4,3617.229781343288,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-89,14.9R20,Radial,Radial standard,pol,14.9,378.46,85.0023780584474,20,1151.4,3617.229781343288,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-20
-90,320/85R24,Radial,Radial métrico,mm,320,320,85,24,1154,3625.3979222426215,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 12.4-24
-91,420/65R24,Radial,Radial métrico,mm,420,420,65,24,1155.6,3630.4244704883645,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-24
-92,12.4-24,Diagonal,Diagonal standard,pol,12.4,314.96,87.2174244348489,24,1159,3641.1058855105703,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-93,12.4R24,Radial,Radial standard,pol,12.4,314.96,87.2174244348489,24,1159,3641.1058855105703,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-24
-94,320/70R28,Radial,Radial métrico,mm,320,320,70,28,1159.2,3641.734204041288,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-28
-95,440/65R24,Radial,Radial métrico,mm,440,440,65,24,1182,3713.3625165431354,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 11.2-28
-96,280/85R28,Radial,Radial métrico,mm,280,280,85,28,1187.2,3729.6987983418026,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-28
-97,340/85R24,Radial,Radial métrico,mm,340,340,85,24,1187.6,3730.955435403238,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-24
-98,420/70R24,Radial,Radial métrico,mm,420,420,70,24,1197.6,3762.371361939136,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-24
-99,11.2-28,Diagonal,Diagonal standard,pol,11.2,284.47999999999996,86.78993250843648,28,1205,3785.6191475757005,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-100,11.2R28,Radial,Radial standard,pol,11.2,284.47999999999996,86.78993250843648,28,1205,3785.6191475757005,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-28
-101,13.6-24,Diagonal,Diagonal standard,pol,13.6,345.44,86.90365910143586,24,1210,3801.3271108436497,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-102,13.6R24,Radial,Radial standard,pol,13.6,345.44,86.90365910143586,24,1210,3801.3271108436497,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-24
-103,360/70R28,Radial,Radial métrico,mm,360,360,70,28,1215.2,3817.663392642317,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-28
-104,270/75R32,Radial,Radial métrico,mm,270,270,75,32,1217.8,3825.83153354165,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-24
-105,9.5-32,Diagonal,Diagonal standard,pol,9.5,241.29999999999998,84.99792789059263,32,1223,3842.167815340317,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-106,9.5R32,Radial,Radial standard,pol,9.5,241.29999999999998,84.99792789059263,32,1223,3842.167815340317,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-32
-107,480/65R24,Radial,Radial métrico,mm,480,480,65,24,1233.6,3875.4686974683686,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-24
-108,380/70R28,Radial,Radial métrico,mm,380,380,70,28,1243.2,3905.627986942831,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-28
-109,14.9R24,Radial,Radial standard,pol,14.9,378.46,83.94546319293983,24,1245,3911.2828537192922,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 14.9-24
-110,420/70R26,Radial,Radial métrico,mm,420,420,70,26,1248.4,3921.964268741498,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-26
-111,230/95R32,Radial,Radial métrico,mm,230,230,95,32,1249.8,3926.362498456523,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-32
-112,320/85R28,Radial,Radial métrico,mm,320,320,85,28,1255.2,3943.3270987859087,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-28
-113,380/85R24,Radial,Radial métrico,mm,380,380,85,24,1256,3945.84037290878,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 14.9-24
-114,420/65R28,Radial,Radial métrico,mm,420,420,65,28,1257.2,3949.610284093088,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-28
-115,12.4-28,Diagonal,Diagonal standard,pol,12.4,314.96,87.1221742443485,28,1260,3958.4067435231395,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-116,12.4R28,Radial,Radial standard,pol,12.4,314.96,87.1221742443485,28,1260,3958.4067435231395,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-28
-117,14.9-24,Diagonal,Diagonal standard,pol,14.9,378.46,86.58775035670878,24,1265,3974.1147067910883,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-118,480/70R24,Radial,Radial métrico,mm,480,480,70,24,1281.6,4026.2651448406787,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24
-119,440/65R28,Radial,Radial métrico,mm,440,440,65,28,1283,4030.6633745557046,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 13.6-28
-120,340/85R28,Radial,Radial métrico,mm,340,340,85,28,1289.2,4050.1412490079615,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-28
-121,13.6-28,Diagonal,Diagonal standard,pol,13.6,345.44,86.81681333950905,28,1311,4118.627968856219,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-122,13.6R28,Radial,Radial standard,pol,13.6,345.44,86.81681333950905,28,1311,4118.627968856219,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-28
-123,540/65R24,Radial,Radial métrico,mm,540,540,65,24,1311.6,4120.512924448372,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24
-124,290/95R30,Radial,Radial métrico,mm,290,290,95,30,1313,4124.911154163398,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-30
-125,14.9-26,Diagonal,Diagonal standard,pol,14.9,378.46,86.61417322834647,26,1316,4134.335932124168,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-126,14.9R26,Radial,Radial standard,pol,14.9,378.46,86.61417322834647,26,1316,4134.335932124168,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-26
-127,420/85R24,Radial,Radial métrico,mm,420,420,85,24,1323.6,4158.21203629145,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24
-128,9.5-36,Diagonal,Diagonal standard,pol,9.5,241.29999999999998,84.99792789059262,36,1324.6,4161.353628945039,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-129,9.5R36,Radial,Radial standard,pol,9.5,241.29999999999998,84.99792789059262,36,1324.6,4161.353628945039,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-36
-130,7.2-40,Diagonal,Diagonal standard,pol,7.2,182.88,85.00109361329837,40,1326.9,4168.579292048296,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-131,7.2R40,Radial,Radial standard,pol,7.2,182.88,85.00109361329837,40,1326.9,4168.579292048296,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 7.2-40
-132,230/90R36,Radial,Radial métrico,mm,230,230,90,36,1328.4,4173.2916810286815,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24
-133,480/70R26,Radial,Radial métrico,mm,480,480,70,26,1332.4,4185.85805164304,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-26
-134,16.9-24,Diagonal,Diagonal standard,pol,16.9,429.25999999999993,84.26128686576902,24,1333,4187.743007235194,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-135,16.9R24,Radial,Radial standard,pol,16.9,429.25999999999993,84.26128686576902,24,1333,4187.743007235194,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-24
-136,480/65R28,Radial,Radial métrico,mm,480,480,65,28,1335,4194.026192542374,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 14.9-28
-137,270/80R36,Radial,Radial métrico,mm,270,270,80,36,1346.4,4229.840348793297,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-28
-138,12.4-32,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491998984,32,1348.2,4235.495215569759,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-139,12.4R32,Radial,Radial standard,pol,12.4,314.96,84.99491998984,32,1348.2,4235.495215569759,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-32
-140,230/95R36,Radial,Radial métrico,mm,230,230,95,36,1351.4,4245.548312061247,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-36
-141,380/85R28,Radial,Radial métrico,mm,380,380,85,28,1357.2,4263.769549452068,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-28
-142,180/95R40,Radial,Radial métrico,mm,180,180,95,40,1358,4266.282823574939,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.2-40
-143,540/65R26,Radial,Radial métrico,mm,540,540,65,26,1362.4,4280.105831250735,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-26
-144,14.9-28,Diagonal,Diagonal standard,pol,14.9,378.46,86.64059609998415,28,1367,4294.557157457247,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-145,14.9R28,Radial,Radial standard,pol,14.9,378.46,86.64059609998415,28,1367,4294.557157457247,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-28
-146,480/70R28,Radial,Radial métrico,mm,480,480,70,28,1383.2,4345.450958445402,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-34
-147,16.9-26,Diagonal,Diagonal standard,pol,16.9,429.25999999999993,84.28458277034899,26,1384,4347.9642325682735,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-148,16.9R26,Radial,Radial standard,pol,16.9,429.25999999999993,84.28458277034899,26,1384,4347.9642325682735,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-26
-149,520/70R26,Radial,Radial métrico,mm,520,520,70,26,1388.4,4361.787240244069,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-26
-150,11.2-36,Diagonal,Diagonal standard,pol,11.2,284.47999999999996,84.99718785151858,36,1398,4391.946529718531,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-151,11.2R36,Radial,Radial standard,pol,11.2,284.47999999999996,84.99718785151858,36,1398,4391.946529718531,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-36
-152,12.4-34,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491998984,34,1399,4395.088122372121,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-153,12.4R34,Radial,Radial standard,pol,12.4,314.96,84.99491998984,34,1399,4395.088122372121,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-34
-154,14.9-30,Diagonal,Diagonal standard,pol,14.9,378.46,85.0023780584474,30,1405.4,4415.194315355096,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-155,14.9R30,Radial,Radial standard,pol,14.9,378.46,85.0023780584474,30,1405.4,4415.194315355096,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-30
-156,320/85R34,Radial,Radial métrico,mm,320,320,85,34,1407.6,4422.105819192992,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-34
-157,380/85R30,Radial,Radial métrico,mm,380,380,85,30,1408,4423.362456254428,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-30
-158,540/65R28,Radial,Radial métrico,mm,540,540,65,28,1413,4439.070419522378,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 12.4-34
-159,290/95R34,Radial,Radial métrico,mm,290,290,95,34,1414.6,4444.096967768121,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-34
-160,420/85R28,Radial,Radial métrico,mm,420,420,85,28,1425,4476.769531365455,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 16.9-28
-161,9.5-40,Diagonal,Diagonal standard,pol,9.5,241.29999999999998,84.99792789059263,40,1426.2,4480.539442549763,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-162,9.5R40,Radial,Radial standard,pol,9.5,241.29999999999998,84.99792789059263,40,1426.2,4480.539442549763,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-40
-163,270/95R36,Radial,Radial métrico,mm,270,270,95,36,1427.4,4484.309353734071,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-36
-164,16.9-28,Diagonal,Diagonal standard,pol,16.9,429.25999999999993,84.30787867492897,28,1435,4508.185457901353,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-165,16.9R28,Radial,Radial standard,pol,16.9,429.25999999999993,84.30787867492897,28,1435,4508.185457901353,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 16.9-28
-166,520/70R28,Radial,Radial métrico,mm,520,520,70,28,1439.2,4521.3801470464305,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-28
-167,460/85R26,Radial,Radial métrico,mm,460,460,85,26,1442,4530.1766064764815,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-26
-168,18.4-26,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.4744950359466,26,1450,4555.3093477052,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-169,18.4R26,Radial,Radial standard,pol,18.4,467.35999999999996,84.4744950359466,26,1450,4555.3093477052,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 18.4-26
-170,230/95R40,Radial,Radial métrico,mm,230,230,95,40,1453,4564.734125665969,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-40
-171,12.4-36,Diagonal,Diagonal standard,pol,12.4,314.96,87.249174498349,36,1464,4599.291644855457,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base
-172,12.4R36,Radial,Radial standard,pol,12.4,314.96,87.249174498349,36,1464,4599.291644855457,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-36
-173,540/65R30,Radial,Radial métrico,mm,540,540,65,30,1464,4599.291644855457,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 14.9-34
-174,380/80R34,Radial,Radial métrico,mm,380,380,80,34,1471.6,4623.167749022739,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-34
-175,420/85R30,Radial,Radial métrico,mm,420,420,85,30,1476,4636.990756698535,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 16.9-30
-176,480/70R30,Radial,Radial métrico,mm,480,480,70,30,1478,4643.273942005714,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-30
-177,16.9-30,Diagonal,Diagonal standard,pol,16.9,429.25999999999993,84.21469505660906,30,1485,4665.265090580843,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-178,16.9R30,Radial,Radial standard,pol,16.9,429.25999999999993,84.21469505660906,30,1485,4665.265090580843,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 16.9-30
-179,480/65R34,Radial,Radial métrico,mm,480,480,65,34,1487.6,4673.433231480176,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-34
-180,600/65R28,Radial,Radial métrico,mm,600,600,65,28,1491,4684.114646502381,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 14.9-34
-181,340/85R36,Radial,Radial métrico,mm,340,340,85,36,1492.4,4688.512876217407,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-36
-182,420/75R34,Radial,Radial métrico,mm,420,420,75,34,1493.6,4692.282787401715,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-30
-183,13.6-36,Diagonal,Diagonal standard,pol,13.6,345.44,84.99305233904585,36,1501.6,4717.415528630433,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-184,13.6R36,Radial,Radial standard,pol,13.6,345.44,84.99305233904585,36,1501.6,4717.415528630433,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-36
-185,18.4-28,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.99871619308458,28,1505.7,4730.296058510152,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-186,18.4R28,Radial,Radial standard,pol,18.4,467.35999999999996,84.99871619308458,28,1505.7,4730.296058510152,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-28
-187,14.9-34,Diagonal,Diagonal standard,pol,14.9,378.46,85.0023780584474,34,1507,4734.380128959819,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-188,14.9R34,Radial,Radial standard,pol,14.9,378.46,85.0023780584474,34,1507,4734.380128959819,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-34
-189,IF320/85R36,Radial,IF radial métrico,mm,320,320,85,36,1509,4740.663314266998,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 12.4-36
-190,320/85R38,Radial,Radial métrico,mm,320,320,85,38,1509.2,4741.2916327977155,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-38
-191,380/85R34,Radial,Radial métrico,mm,380,380,85,34,1509.6,4742.548269859151,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-34
-192,12.4-38,Diagonal,Diagonal standard,pol,12.4,314.96,87.1221742443485,38,1514,4756.371277534947,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-193,12.4R38,Radial,Radial standard,pol,12.4,314.96,87.1221742443485,38,1514,4756.371277534947,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-38
-194,210/95R44,Radial,Radial métrico,mm,210,210,95,44,1516.6,4764.53941843428,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-30
-195,420/90R30,Radial,Radial métrico,mm,420,420,90,30,1518,4768.937648149306,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 16.9-30
-196,620/70R26,Radial,Radial métrico,mm,620,620,70,26,1528.4,4801.61021174664,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-30
-197,600/65R30,Radial,Radial métrico,mm,600,600,65,30,1542,4844.335871835461,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-30
-198,IF340/85R38,Radial,IF radial métrico,mm,340,340,85,38,1543,4847.47746448905,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 13.6-38
-199,340/85R38,Radial,Radial métrico,mm,340,340,85,38,1543.2,4848.105783019769,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-38
-200,460/85R30,Radial,Radial métrico,mm,460,460,85,30,1544,4850.6190571426405,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-30
-201,600/70R28,Radial,Radial métrico,mm,600,600,70,28,1551,4872.6102057177695,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 18.4-30
-202,18.4-30,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.5172885997946,30,1552,4875.751798371359,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-203,18.4R30,Radial,Radial standard,pol,18.4,467.35999999999996,84.5172885997946,30,1552,4875.751798371359,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 18.4-30
-204,230/95R44,Radial,Radial métrico,mm,230,230,95,44,1554.6,4883.919939270692,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34
-205,13.6-38,Diagonal,Diagonal standard,pol,13.6,345.44,86.81681333950905,38,1565,4916.592502868026,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-206,13.6R38,Radial,Radial standard,pol,13.6,345.44,86.81681333950905,38,1565,4916.592502868026,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-38
-207,540/65R34,Radial,Radial métrico,mm,540,540,65,34,1565.6,4918.47745846018,Cálculo nominal teórico (explicit),Equivalência relacionada a 15.5-38
-208,15.5-38,Diagonal,Diagonal standard,pol,15.5,393.7,76.68275336550674,38,1569,4929.158873482385,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base
-209,15.5R38,Radial,Radial standard,pol,15.5,393.7,76.68275336550674,38,1569,4929.158873482385,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 15.5-38
-210,280/90R42,Radial,Radial métrico,mm,280,280,90,42,1570.8,4934.813740258847,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-48
-211,380/80R38,Radial,Radial métrico,mm,380,380,80,38,1573,4941.725244096745,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 13.6-38
-212,IF380/80R38,Radial,IF radial métrico,mm,380,380,80,38,1573,4941.725244096745,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 13.6-38
-213,420/85R34,Radial,Radial métrico,mm,420,420,85,34,1577.6,4956.176570303257,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34
-214,320/80R42,Radial,Radial métrico,mm,320,320,80,42,1578.8,4959.9464814875655,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-42
-215,480/70R34,Radial,Radial métrico,mm,480,480,70,34,1580,4963.716392671873,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-34
-216,600/60R34,Radial,Radial métrico,mm,600,600,60,34,1583.6,4975.026126224796,Cálculo nominal teórico (explicit),Equivalência relacionada a 23.1-34
-217,16.9-34,Diagonal,Diagonal standard,pol,16.9,429.25999999999993,84.26128686576902,34,1587,4985.707541247001,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-218,16.9R34,Radial,Radial standard,pol,16.9,429.25999999999993,84.26128686576902,34,1587,4985.707541247001,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-34
-219,620/75R26,Radial,Radial métrico,mm,620,620,75,26,1590,4995.132319207771,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-30
-220,600/65R32,Radial,Radial métrico,mm,600,600,65,32,1592.8,5003.928778637823,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34
-221,600/70R30,Radial,Radial métrico,mm,600,600,70,30,1602,5032.831431050849,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-34
-222,12.4-42,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491998984,42,1602.2,5033.459749581567,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-223,12.4R42,Radial,Radial standard,pol,12.4,314.96,84.99491998984,42,1602.2,5033.459749581567,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-42
-224,23.1-26,Diagonal,Diagonal standard,pol,23.1,586.74,80.49561986569861,26,1605,5042.256209011618,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base
-225,23.1R26,Radial,Radial standard,pol,23.1,586.74,80.49561986569861,26,1605,5042.256209011618,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-26
-226,14.9-38,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237805844739,38,1608.6,5053.565942564541,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-227,14.9R38,Radial,Radial standard,pol,14.9,378.46,85.00237805844739,38,1608.6,5053.565942564541,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-38
-228,380/85R38,Radial,Radial métrico,mm,380,380,85,38,1611.2,5061.734083463874,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-38
-229,710/60R30,Radial,Radial métrico,mm,710,710,60,30,1614,5070.530542893926,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34
-230,1000/50R25,Radial,Radial métrico,mm,1000,1000,50,25,1635,5136.503988619312,Cálculo nominal teórico (explicit),Equivalência relacionada a 66x43.00-25
-231,750/65R26,Radial,Radial métrico,mm,750,750,65,26,1636,5139.645581272902,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 28L-26
-232,480/70R38,Radial,Radial métrico,mm,480,480,70,38,1637.2,5143.415492457209,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-38
-233,520/70R34,Radial,Radial métrico,mm,520,520,70,34,1640,5152.2119518872605,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-34
-234,IF320/90R42,Radial,IF radial métrico,mm,320,320,90,42,1643,5161.63672984803,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 12.4-42
-235,600/65R34,Radial,Radial métrico,mm,600,600,65,34,1644,5164.77832250162,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 23.1-34
-236,460/85R34,Radial,Radial métrico,mm,460,460,85,34,1646,5171.061507808799,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-34
-237,270/90R46,Radial,Radial métrico,mm,270,270,90,46,1654.4,5197.4508860989545,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-38
-238,18.4-34,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.88103389250259,34,1657,5205.619026998287,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-239,18.4R34,Radial,Radial standard,pol,18.4,467.35999999999996,84.88103389250259,34,1657,5205.619026998287,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-34
-240,540/65R38,Radial,Radial métrico,mm,540,540,65,38,1667,5237.034953534185,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 16.9-38
-241,66x43.00-25,Diagonal,Flutuação diagonal,pol,43,1092.2,47.674418604651166,25,1676.4,5266.56592447793,"Cálculo nominal teórico (flotation, relação OD marcada)",Medida diagonal da tabela-base
-242,66x43.00R25,Não classificada,Não classificada,,,,,,1676.4,5266.56592447793,Cálculo nominal teórico (flotation),Equivalência relacionada a 66x43.00-25
-243,480/75R38,Radial,Radial métrico,mm,480,480,75,38,1685.2,5294.21193982952,Cálculo nominal teórico (explicit),Equivalência relacionada a 15.5-38
-244,620/75R30,Radial,Radial métrico,mm,620,620,75,30,1692,5315.57476987393,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34
-245,520/70R38,Radial,Radial métrico,mm,520,520,70,38,1693.2,5319.344681058238,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38
-246,16.9-38,Diagonal,Diagonal standard,pol,16.9,429.25999999999993,84.99510786003823,38,1694.9,5324.685388569341,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-247,16.9R38,Radial,Radial standard,pol,16.9,429.25999999999993,84.99510786003823,38,1694.9,5324.685388569341,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-38
-248,11.2-48,Diagonal,Diagonal standard,pol,11.2,284.47999999999996,84.99718785151859,48,1702.8,5349.5039705327,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-249,11.2R48,Radial,Radial standard,pol,11.2,284.47999999999996,84.99718785151859,48,1702.8,5349.5039705327,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-48
-250,600/70R34,Radial,Radial métrico,mm,600,600,70,34,1703.6,5352.017244655572,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-38
-251,12.4-46,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491998984,46,1703.8,5352.645563186289,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-252,12.4R46,Radial,Radial standard,pol,12.4,314.96,84.99491998984,46,1703.8,5352.645563186289,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-46
-253,23.1-30,Diagonal,Diagonal standard,pol,23.1,586.74,80.52970651395847,30,1707,5362.698659677777,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base
-254,23.1R30,Radial,Radial standard,pol,23.1,586.74,80.52970651395847,30,1707,5362.698659677777,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-30
-255,23.1-28,Diagonal,Diagonal standard,pol,23.1,586.74,85.00357909806729,28,1708.7,5368.03936718888,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-256,23.1R28,Radial,Radial standard,pol,23.1,586.74,85.00357909806729,28,1708.7,5368.03936718888,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-28
-257,710/60R34,Radial,Radial métrico,mm,710,710,60,34,1715.6,5389.716356498649,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38
-258,270/95R48,Radial,Radial métrico,mm,270,270,95,48,1732.2,5441.866794548239,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-48
-259,480/80R38,Radial,Radial métrico,mm,480,480,80,38,1733.2,5445.0083872018295,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38
-260,IF320/90R46,Radial,IF radial métrico,mm,320,320,90,46,1744,5478.937587860599,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 12.4-46
-261,600/65R38,Radial,Radial métrico,mm,600,600,65,38,1745,5482.079180514189,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 18.4-38
-262,340/85R46,Radial,Radial métrico,mm,340,340,85,46,1746.4,5486.477410229215,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-46
-263,460/85R38,Radial,Radial métrico,mm,460,460,85,38,1747.2,5488.990684352087,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38
-264,18.4-38,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.4958918178706,38,1755,5513.4951070500865,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base
-265,18.4R38,Radial,Radial standard,pol,18.4,467.35999999999996,84.4958918178706,38,1755,5513.4951070500865,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-38
-266,13.6-46,Diagonal,Diagonal standard,pol,13.6,345.44,84.99305233904586,46,1755.6,5515.380062642241,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-267,13.6R46,Radial,Radial standard,pol,13.6,345.44,84.99305233904586,46,1755.6,5515.380062642241,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-46
-268,580/70R38,Radial,Radial métrico,mm,580,580,70,38,1777.2,5583.23846395978,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-38
-269,650/75R32,Radial,Radial métrico,mm,650,650,75,32,1789,5620.30925727214,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-38
-270,620/75R34,Radial,Radial métrico,mm,620,620,75,34,1793.6,5634.760583478653,Cálculo nominal teórico (explicit),Equivalência relacionada a 23.1-34
-271,28L-26,Diagonal,Diagonal L,pol,28,711.1999999999999,79.9985939257593,26,1798.3,5649.526068950525,"Cálculo nominal teórico (standard_L, relação 80.0)",Medida diagonal da tabela-base
-272,28LR26,Radial,Radial standard L,pol,28,711.1999999999999,79.9985939257593,26,1798.3,5649.526068950525,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 28L-26
-273,24.1-30,Diagonal,Diagonal standard,pol,24.1,612.14,84.99689613487111,30,1802.6,5663.034917360961,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-274,24.1R30,Radial,Radial standard,pol,24.1,612.14,84.99689613487111,30,1802.6,5663.034917360961,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.1-30
-275,24.5-32,Diagonal,Diagonal standard,pol,24.5,622.3,79.559697894906,32,1803,5664.291554422397,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base
-276,24.5R32,Radial,Radial standard,pol,24.5,622.3,79.559697894906,32,1803,5664.291554422397,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-32
-277,12.4-50,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491998984,50,1805.4,5671.831376791013,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-278,12.4R50,Radial,Radial standard,pol,12.4,314.96,84.99491998984,50,1805.4,5671.831376791013,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-50
-279,650/65R38,Radial,Radial métrico,mm,650,650,65,38,1811,5689.424295651115,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 20.8-38
-280,14.9-46,Diagonal,Diagonal standard,pol,14.9,378.46,85.0023780584474,46,1811.8,5691.937569773987,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-281,14.9R46,Radial,Radial standard,pol,14.9,378.46,85.0023780584474,46,1811.8,5691.937569773987,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-46
-282,380/85R46,Radial,Radial métrico,mm,380,380,85,46,1814.4,5700.105710673321,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-46
-283,680/70R34,Radial,Radial métrico,mm,680,680,70,34,1815.6,5703.875621857628,Cálculo nominal teórico (explicit),Equivalência relacionada a 24.5-32
-284,20.8-38,Diagonal,Diagonal standard,pol,20.8,528.3199999999999,82.22289521502123,38,1834,5761.680926683681,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base
-285,20.8R38,Radial,Radial standard,pol,20.8,528.3199999999999,82.22289521502123,38,1834,5761.680926683681,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 20.8-38
-286,480/80R42,Radial,Radial métrico,mm,480,480,80,42,1834.8,5764.1942008065525,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-42
-287,650/75R34,Radial,Radial métrico,mm,650,650,75,34,1838.6,5776.132252890194,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-38
-288,420/80R46,Radial,Radial métrico,mm,420,420,80,46,1840.4,5781.787119666656,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-46
-289,320/90R50,Radial,Radial métrico,mm,320,320,90,50,1846,5799.380038526758,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-50
-290,250/95R54,Radial,Radial métrico,mm,250,250,95,54,1846.6,5801.264994118912,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-54
-291,600/65R42,Radial,Radial métrico,mm,600,600,65,42,1846.8,5801.8933126496295,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-42
-292,520/85R38,Radial,Radial métrico,mm,520,520,85,38,1849,5808.804816487527,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 20.8-38
-293,380/90R46,Radial,Radial métrico,mm,380,380,90,46,1852,5818.229594448297,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 14.9-46
-294,IF380/90R46,Radial,IF radial métrico,mm,380,380,90,46,1852,5818.229594448297,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 14.9-46
-295,VF380/90R46,Radial,VF radial métrico,mm,380,380,90,46,1852,5818.229594448297,"ALAPA cap. 7 (medida base), PDF p. 192",Equivalência relacionada a 14.9-46
-296,800/65R32,Radial,Radial métrico,mm,800,800,65,32,1853,5821.371187101887,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 30.5L-32
-297,73x44.00-32,Diagonal,Flutuação diagonal,pol,44,1117.6,46.5909090909091,32,1854.2,5825.141098286194,"Cálculo nominal teórico (flotation, relação OD marcada)",Medida diagonal da tabela-base
-298,73x44.00R32,Não classificada,Não classificada,,,,,,1854.2,5825.141098286194,Cálculo nominal teórico (flotation),Equivalência relacionada a 73x44.00-32
-299,11.2-54,Diagonal,Diagonal standard,pol,11.2,284.47999999999996,84.99718785151859,54,1855.2,5828.2826909397845,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-300,11.2R54,Radial,Radial standard,pol,11.2,284.47999999999996,84.99718785151859,54,1855.2,5828.2826909397845,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-54
-301,23.1-34,Diagonal,Diagonal standard,pol,23.1,586.74,85.00357909806728,34,1861.1,5846.818087595963,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-302,23.1R34,Radial,Radial standard,pol,23.1,586.74,85.00357909806728,34,1861.1,5846.818087595963,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-34
-303,18.4-42,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.99871619308456,42,1861.3,5847.446406126682,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-304,18.4R42,Radial,Radial standard,pol,18.4,467.35999999999996,84.99871619308456,42,1861.3,5847.446406126682,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-42
-305,1050/50R32,Radial,Radial métrico,mm,1050,1050,50,32,1862.8,5852.158795107067,Cálculo nominal teórico (explicit),Equivalência relacionada a 73x44.00-32
-306,28.1-26,Diagonal,Diagonal standard,pol,28.1,713.74,85.00294224787739,26,1873.8,5886.716314296555,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-307,28.1R26,Radial,Radial standard,pol,28.1,713.74,85.00294224787739,26,1873.8,5886.716314296555,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 28.1-26
-308,580/70R42,Radial,Radial métrico,mm,580,580,70,42,1878.8,5902.424277564503,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-42
-309,30.5L-32,Diagonal,Diagonal L,pol,30.5,774.6999999999999,68.81373434878019,32,1879,5903.052596095221,"ALAPA cap. 7, PDF p. 197",Medida diagonal da tabela-base
-310,30.5LR32,Radial,Radial standard L,pol,30.5,774.6999999999999,68.81373434878019,32,1879,5903.052596095221,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 30.5L-32
-311,270/95R54,Radial,Radial métrico,mm,270,270,95,54,1884.6,5920.645514955324,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-42
-312,900/60R32,Radial,Radial métrico,mm,900,900,60,32,1893,5947.034893245478,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 20.8-42
-313,16.9-46,Diagonal,Diagonal standard,pol,16.9,429.25999999999993,84.99510786003822,46,1898.1,5963.057015778786,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-314,16.9R46,Radial,Radial standard,pol,16.9,429.25999999999993,84.99510786003822,46,1898.1,5963.057015778786,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-46
-315,12.4-54,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491998984,54,1907,5991.017190395735,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-316,12.4R54,Radial,Radial standard,pol,12.4,314.96,84.99491998984,54,1907,5991.017190395735,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-54
-317,650/65R42,Radial,Radial métrico,mm,650,650,65,42,1911.8,6006.096835132967,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-42
-318,14.9-50,Diagonal,Diagonal standard,pol,14.9,378.46,85.0023780584474,50,1913.4,6011.12338337871,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-319,14.9R50,Radial,Radial standard,pol,14.9,378.46,85.0023780584474,50,1913.4,6011.12338337871,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-50
-320,20.8-42,Diagonal,Diagonal standard,pol,20.8,528.3199999999999,82.16611144760752,42,1935,6078.98178469625,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base
-321,20.8R42,Radial,Radial standard,pol,20.8,528.3199999999999,82.16611144760752,42,1935,6078.98178469625,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 20.8-42
-322,620/70R42,Radial,Radial métrico,mm,620,620,70,42,1935,6078.98178469625,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 20.8-42
-323,480/80R46,Radial,Radial métrico,mm,480,480,80,46,1936.4,6083.380014411276,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-46
-324,320/90R54,Radial,Radial métrico,mm,320,320,90,54,1947.6,6118.565852131481,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-54
-325,520/85R42,Radial,Radial métrico,mm,520,520,85,42,1951,6129.247267153686,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 18.4-42
-326,380/90R50,Radial,Radial métrico,mm,380,380,90,50,1954,6138.672045114456,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-50
-327,710/70R38,Radial,Radial métrico,mm,710,710,70,38,1959,6154.380008382404,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 20.8-42
-328,18.4-46,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.99871619308459,46,1962.9,6166.632219731405,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-329,18.4R46,Radial,Radial standard,pol,18.4,467.35999999999996,84.99871619308459,46,1962.9,6166.632219731405,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-46
-330,35.5L-32,Diagonal,Diagonal L,pol,35.5,901.6999999999999,66.44116668515028,32,2011,6317.742826369074,"ALAPA cap. 7, PDF p. 197",Medida diagonal da tabela-base
-331,35.5LR32,Radial,Radial standard L,pol,35.5,901.6999999999999,66.44116668515028,32,2011,6317.742826369074,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 35.5L-32
-332,14.9-54,Diagonal,Diagonal standard,pol,14.9,378.46,85.0023780584474,54,2015,6330.309196983433,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-333,14.9R54,Radial,Radial standard,pol,14.9,378.46,85.0023780584474,54,2015,6330.309196983433,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-54
-334,24.5-38,Diagonal,Diagonal standard,pol,24.5,622.3,84.99919652900532,38,2023.1,6355.756097477511,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-335,24.5R38,Radial,Radial standard,pol,24.5,622.3,84.99919652900532,38,2023.1,6355.756097477511,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-38
-336,620/70R46,Radial,Radial métrico,mm,620,620,70,46,2036.4,6397.539279770255,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-46
-337,480/80R50,Radial,Radial métrico,mm,480,480,80,50,2038,6402.565828015999,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-50
-338,320/105R54,Radial,Radial métrico,mm,320,320,105,54,2043.6,6420.158746876101,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-54
-339,520/85R46,Radial,Radial métrico,mm,520,520,85,46,2052.4,6447.804762227692,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-46
-340,380/90R54,Radial,Radial métrico,mm,380,380,90,54,2055.6,6457.857858719179,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-54
-341,710/70R42,Radial,Radial métrico,mm,710,710,70,42,2061,6474.822459048563,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 20.8-46
-342,18.4-50,Diagonal,Diagonal standard,pol,18.4,467.35999999999996,84.99871619308456,50,2064.5,6485.818033336128,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-343,18.4R50,Radial,Radial standard,pol,18.4,467.35999999999996,84.99871619308456,50,2064.5,6485.818033336128,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-50
-344,20.8-46,Diagonal,Diagonal standard,pol,20.8,528.3199999999999,84.99583585705636,46,2066.5,6492.101218643307,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-345,20.8R46,Radial,Radial standard,pol,20.8,528.3199999999999,84.99583585705636,46,2066.5,6492.101218643307,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 20.8-46
-346,380/105R50,Radial,Radial métrico,mm,380,380,105,50,2068,6496.813607623692,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-50
-347,650/85R38,Radial,Radial métrico,mm,650,650,85,38,2071,6506.238385584462,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 20.8-42
-348,900/70R32,Radial,Radial métrico,mm,900,900,70,32,2072.8,6511.893252360924,Cálculo nominal teórico (explicit),Equivalência relacionada a 35.5L-32
-349,800/70R38,Radial,Radial métrico,mm,800,800,70,38,2085,6550.220682734719,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 30.5L-38
-350,IF800/70R38,Radial,IF radial métrico,mm,800,800,70,38,2085,6550.220682734719,"ALAPA cap. 7, PDF p. 201",Equivalência relacionada a 30.5L-38
-351,24.5-42,Diagonal,Diagonal standard,pol,24.5,622.3,84.99919652900529,42,2124.7,6674.941911082233,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-352,24.5R42,Radial,Radial standard,pol,24.5,622.3,84.99919652900529,42,2124.7,6674.941911082233,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-42
-353,710/75R42,Radial,Radial métrico,mm,710,710,75,42,2131.8,6697.247218922722,Cálculo nominal teórico (explicit),Equivalência relacionada a 28.1-42
-354,900/75R32,Radial,Radial métrico,mm,900,900,75,32,2162.8,6794.636591184005,Cálculo nominal teórico (explicit),Equivalência relacionada a 35.5L-32
-355,28.1-38,Diagonal,Diagonal standard,pol,28.1,713.74,85.00294224787739,38,2178.6,6844.273755110723,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-356,480/95R50,Radial,Radial métrico,mm,480,480,95,50,2182,6854.955170132928,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-50
-357,30.5L-38,Diagonal,Diagonal L,pol,30.5,774.6999999999999,79.99870917774624,38,2204.7,6926.269323369416,"Cálculo nominal teórico (standard_L, relação 80.0)",Medida diagonal da tabela-base
-358,30.5LR38,Radial,Radial standard L,pol,30.5,774.6999999999999,79.99870917774624,38,2204.7,6926.269323369416,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 30.5L-38
-359,24.5-46,Diagonal,Diagonal standard,pol,24.5,622.3,84.99919652900533,46,2226.3,6994.127724686957,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-360,24.5R46,Radial,Radial standard,pol,24.5,622.3,84.99919652900533,46,2226.3,6994.127724686957,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-46
-361,800/80R38,Radial,Radial métrico,mm,800,800,80,38,2245.2,7053.503825839803,Cálculo nominal teórico (explicit),Equivalência relacionada a 30.5L-32
-362,800/75R42,Radial,Radial métrico,mm,800,800,75,42,2266.8,7121.362227157344,Cálculo nominal teórico (explicit),Equivalência relacionada a 30.5L-32
-363,28.1-42,Diagonal,Diagonal standard,pol,28.1,713.74,85.00294224787737,42,2280.2,7163.459568715446,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base
-364,28.1R42,Radial,Radial standard,pol,28.1,713.74,85.00294224787737,42,2280.2,7163.459568715446,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 28.1-42
-365,480/95R54,Radial,Radial métrico,mm,480,480,95,54,2283.6,7174.140983737651,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-54
-366,850/80R38,Radial,Radial métrico,mm,850,850,80,38,2325.2,7304.831238126986,Cálculo nominal teórico (explicit),Equivalência relacionada a 30.5L-38
+﻿id,medida,construcao,tecnologia,unidade_largura,largura_original,largura_mm,serie_efetiva,aro_pol,de_mm,circunferencia_mm,fonte_diametro,observacao,qualidade_fonte
+1,8.3-10,Diagonal,Diagonal standard,pol,8.3,210.82,85.00142301,10,612.4,1923.911341,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+2,8.3R10,Radial,Radial standard,pol,8.3,210.82,85.00142301,10,612.4,1923.911341,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-10,Proxy dimensional
+3,260/70R10,Radial,Radial métrico,mm,260,260,70,10,618,1941.50426,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.3-10,Cálculo teórico
+4,9.0/75R16,Radial,Radial standard com série,pol,9,228.6,75,16,749.3,2353.995375,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.00-16,Cálculo teórico
+5,6.50-16,Diagonal,Diagonal standard,pol,6.5,165.1,107.3894609,16,761,2390.752009,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base,ALAPA direta
+6,6.50R16,Radial,Radial standard,pol,6.5,165.1,107.3894609,16,761,2390.752009,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 6.50-16,Proxy dimensional
+7,8.3-16,Diagonal,Diagonal standard,pol,8.3,210.82,85.00142301,16,764.8,2402.690061,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+8,8.3R16,Radial,Radial standard,pol,8.3,210.82,85.00142301,16,764.8,2402.690061,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-16,Proxy dimensional
+9,260/70R16,Radial,Radial métrico,mm,260,260,70,16,770.4,2420.28298,Cálculo nominal teórico (explicit),Equivalência relacionada a 6.50-16,Cálculo teórico
+10,280/70R16,Radial,Radial métrico,mm,280,280,70,16,798.4,2508.247575,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-16,Cálculo teórico
+11,7.50-16,Diagonal,Diagonal standard,pol,7.5,190.5,105.4068241,16,808,2538.406864,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base,ALAPA direta
+12,7.50R16,Radial,Radial standard,pol,7.5,190.5,105.4068241,16,808,2538.406864,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 7.50-16,Proxy dimensional
+13,9.5-16,Diagonal,Diagonal standard,pol,9.5,241.3,84.99792789,16,816.6,2565.424561,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+14,9.5R16,Radial,Radial standard,pol,9.5,241.3,84.99792789,16,816.6,2565.424561,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-16,Proxy dimensional
+15,320/65R16,Radial,Radial métrico,mm,320,320,65,16,822.4,2583.645798,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-16,Cálculo teórico
+16,300/70R16,Radial,Radial métrico,mm,300,300,70,16,826.4,2596.212169,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-16,Cálculo teórico
+17,11L-16,Diagonal,Diagonal L,pol,11,279.4,77.23693629,16,838,2632.654644,"ALAPA cap. 7, PDF p. 182",Medida diagonal da tabela-base,ALAPA direta
+18,11LR16,Radial,Radial standard L,pol,11,279.4,77.23693629,16,838,2632.654644,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11L-16,Proxy dimensional
+19,280/70R18,Radial,Radial métrico,mm,280,280,70,18,849.2,2667.840481,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-18,Cálculo teórico
+20,8.00-20,Diagonal,Diagonal standard,pol,8,203.2,84.99015748,20,853.4,2681.035171,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+21,8.00R20,Radial,Radial standard,pol,8,203.2,84.99015748,20,853.4,2681.035171,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.00-20,Proxy dimensional
+22,9.00-16,Diagonal,Diagonal standard,pol,9,228.6,98.11898513,16,855,2686.061719,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base,ALAPA direta
+23,250/80R18,Radial,Radial métrico,mm,250,250,80,18,857.2,2692.973223,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-18,Cálculo teórico
+24,8.00-18,Diagonal,Diagonal standard,pol,8,203.2,100.3444882,18,865,2717.477645,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+25,8.00R18,Radial,Radial standard,pol,8,203.2,100.3444882,18,865,2717.477645,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.00-18,Proxy dimensional
+26,8.3-20,Diagonal,Diagonal standard,pol,8.3,210.82,85.00142301,20,866.4,2721.875875,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+27,8.3R20,Radial,Radial standard,pol,8.3,210.82,85.00142301,20,866.4,2721.875875,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-20,Proxy dimensional
+28,9.5-18,Diagonal,Diagonal standard,pol,9.5,241.3,84.99792789,18,867.4,2725.017468,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+29,9.5R18,Radial,Radial standard,pol,9.5,241.3,84.99792789,18,867.4,2725.017468,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-18,Proxy dimensional
+30,7.50-18,Diagonal,Diagonal standard,pol,7.5,190.5,108.6089239,18,871,2736.327201,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base,ALAPA direta
+31,7.50R18,Radial,Radial standard,pol,7.5,190.5,108.6089239,18,871,2736.327201,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 7.50-18,Proxy dimensional
+32,260/70R20,Radial,Radial métrico,mm,260,260,70,20,872,2739.468794,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.3-20,Cálculo teórico
+33,260/80R18,Radial,Radial métrico,mm,260,260,80,18,873.2,2743.238705,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.00-18,Cálculo teórico
+34,320/65R18,Radial,Radial métrico,mm,320,320,65,18,873.2,2743.238705,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.50-18,Cálculo teórico
+35,300/70R18,Radial,Radial métrico,mm,300,300,70,18,877.2,2755.805076,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-18,Cálculo teórico
+36,10.5/80R18,Radial,Radial standard com série,pol,10.5,266.7,80,18,883.9,2776.853747,Cálculo nominal teórico (explicit),Equivalência relacionada a 10.5/80-18,Cálculo teórico
+37,10.5/80-18,Diagonal,Diagonal com série,pol,10.5,266.7,80,18,885,2780.309498,"ALAPA cap. 7, PDF p. 194",Medida diagonal da tabela-base,ALAPA direta
+38,275/80R18,Radial,Radial métrico,mm,275,275,80,18,897.2,2818.636929,Cálculo nominal teórico (explicit),Equivalência relacionada a 10.5-18,Cálculo teórico
+39,340/65R18,Radial,Radial métrico,mm,340,340,65,18,899.2,2824.920114,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.5-18,Cálculo teórico
+40,10.00-16,Diagonal,Diagonal standard,pol,10,254,98.34645669,16,906,2846.282944,"ALAPA cap. 7, PDF p. 181",Medida diagonal da tabela-base,ALAPA direta
+41,10.00R16,Radial,Radial standard,pol,10,254,98.34645669,16,906,2846.282944,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 10.00-16,Proxy dimensional
+42,10.5-18,Diagonal,Diagonal standard,pol,10.5,266.7,85.00187477,18,910.6,2860.73427,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+43,10.5R18,Radial,Radial standard,pol,10.5,266.7,85.00187477,18,910.6,2860.73427,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 10.5-18,Proxy dimensional
+44,9.5-20,Diagonal,Diagonal standard,pol,9.5,241.3,84.99792789,20,918.2,2884.610375,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+45,9.5R20,Radial,Radial standard,pol,9.5,241.3,84.99792789,20,918.2,2884.610375,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-20,Proxy dimensional
+46,260/80R20,Radial,Radial métrico,mm,260,260,80,20,924,2902.831612,Cálculo nominal teórico (explicit),Equivalência relacionada a 8.00-20,Cálculo teórico
+47,300/70R20,Radial,Radial métrico,mm,300,300,70,20,928,2915.397983,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-20,Cálculo teórico
+48,275/80R20,Radial,Radial métrico,mm,275,275,80,20,948,2978.229836,Cálculo nominal teórico (explicit),Equivalência relacionada a 10.5-20,Cálculo teórico
+49,320/70R20,Radial,Radial métrico,mm,320,320,70,20,956,3003.362577,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-20,Cálculo teórico
+50,10.5-20,Diagonal,Diagonal standard,pol,10.5,266.7,85.00187477,20,961.4,3020.327177,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+51,10.5R20,Radial,Radial standard,pol,10.5,266.7,85.00187477,20,961.4,3020.327177,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 10.5-20,Proxy dimensional
+52,280/85R20,Radial,Radial métrico,mm,280,280,85,20,984,3091.327171,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-20,Cálculo teórico
+53,12.5-18,Diagonal,Diagonal standard,pol,12.5,317.5,83.43307087,18,987,3100.751949,"ALAPA cap. 7, PDF p. 187 (tratado como 12.5/80-18)",Medida diagonal da tabela-base,ALAPA direta
+54,12.5R18,Radial,Radial standard,pol,12.5,317.5,83.43307087,18,987,3100.751949,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.5-18,Proxy dimensional
+55,11.2-20,Diagonal,Diagonal standard,pol,11.2,284.48,84.99718785,20,991.6,3115.203275,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+56,11.2R20,Radial,Radial standard,pol,11.2,284.48,84.99718785,20,991.6,3115.203275,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-20,Proxy dimensional
+57,8.3-24,Diagonal,Diagonal standard,pol,8.3,210.82,90.93065174,24,993,3119.601505,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+58,8.3R24,Radial,Radial standard,pol,8.3,210.82,90.93065174,24,993,3119.601505,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 8.3-24,Proxy dimensional
+59,335/80R18,Radial,Radial métrico,mm,335,335,80,18,993.2,3120.229824,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.5-18,Cálculo teórico
+60,360/70R20,Radial,Radial métrico,mm,360,360,70,20,1012,3179.291765,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-20,Cálculo teórico
+61,380/70R20,Radial,Radial métrico,mm,380,380,70,20,1040,3267.25636,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.5/80-20,Cálculo teórico
+62,12.4-20,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491999,20,1043.4,3277.937775,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+63,12.4R20,Radial,Radial standard,pol,12.4,314.96,84.99491999,20,1043.4,3277.937775,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-20,Proxy dimensional
+64,335/80R20,Radial,Radial métrico,mm,335,335,80,20,1044,3279.82273,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-24,Cálculo teórico
+65,12.5-20,Diagonal,Diagonal standard,pol,12.5,317.5,85.00787402,20,1047.8,3291.760782,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+66,12.5R20,Radial,Radial standard,pol,12.5,317.5,85.00787402,20,1047.8,3291.760782,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.5-20,Proxy dimensional
+67,9.5-24,Diagonal,Diagonal standard,pol,9.5,241.3,90.84127642,24,1048,3292.389101,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+68,9.5R24,Radial,Radial standard,pol,9.5,241.3,90.84127642,24,1048,3292.389101,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-24,Proxy dimensional
+69,320/85R20,Radial,Radial métrico,mm,320,320,85,20,1052,3304.955472,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-20,Cálculo teórico
+70,420/65R20,Radial,Radial métrico,mm,420,420,65,20,1054,3311.238657,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24,Cálculo teórico
+71,320/70R24,Radial,Radial métrico,mm,320,320,70,24,1057.6,3322.54839,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24,Cálculo teórico
+72,375/75R20,Radial,Radial métrico,mm,375,375,75,20,1070.5,3363.074936,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24,Cálculo teórico
+73,405/70R20,Radial,Radial métrico,mm,405,405,70,20,1075,3377.212103,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.5-20,Cálculo teórico
+74,440/65R20,Radial,Radial métrico,mm,440,440,65,20,1080,3392.920066,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-20,Cálculo teórico
+75,280/85R24,Radial,Radial métrico,mm,280,280,85,24,1085.6,3410.512985,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-24,Cálculo teórico
+76,320/75R24,Radial,Radial métrico,mm,320,320,75,24,1089.6,3423.079355,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-24,Cálculo teórico
+77,13.6-20,Diagonal,Diagonal standard,pol,13.6,345.44,84.99305234,20,1095.2,3440.672274,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+78,13.6R20,Radial,Radial standard,pol,13.6,345.44,84.99305234,20,1095.2,3440.672274,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-20,Proxy dimensional
+79,14.5/80-20,Diagonal,Diagonal com série,pol,14.5,368.3,80,20,1097.3,3447.269619,"Cálculo nominal teórico (explicit, relação 80.0)",Medida diagonal da tabela-base,Cálculo teórico
+80,14.5/80R20,Radial,Radial standard com série,pol,14.5,368.3,80,20,1097.3,3447.269619,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.5/80-20,Cálculo teórico
+81,11.2-24,Diagonal,Diagonal standard,pol,11.2,284.48,86.7196288,24,1103,3465.176697,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+82,11.2R24,Radial,Radial standard,pol,11.2,284.48,86.7196288,24,1103,3465.176697,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-24,Proxy dimensional
+83,360/70R24,Radial,Radial métrico,mm,360,360,70,24,1113.6,3498.477579,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-24,Cálculo teórico
+84,14.5-20,Diagonal,Diagonal standard,pol,14.5,368.3,84.99864241,20,1134.1,3562.880228,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+85,14.5R20,Radial,Radial standard,pol,14.5,368.3,84.99864241,20,1134.1,3562.880228,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.5-20,Proxy dimensional
+86,14.9-20,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237806,20,1151.4,3617.229781,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+87,14.9R20,Radial,Radial standard,pol,14.9,378.46,85.00237806,20,1151.4,3617.229781,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-20,Proxy dimensional
+88,320/85R24,Radial,Radial métrico,mm,320,320,85,24,1154,3625.397922,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 12.4-24,ALAPA direta
+89,420/65R24,Radial,Radial métrico,mm,420,420,65,24,1155.6,3630.42447,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-24,Cálculo teórico
+90,12.4-24,Diagonal,Diagonal standard,pol,12.4,314.96,87.21742443,24,1159,3641.105886,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+91,12.4R24,Radial,Radial standard,pol,12.4,314.96,87.21742443,24,1159,3641.105886,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-24,Proxy dimensional
+92,320/70R28,Radial,Radial métrico,mm,320,320,70,28,1159.2,3641.734204,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-28,Cálculo teórico
+93,440/65R24,Radial,Radial métrico,mm,440,440,65,24,1182,3713.362517,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 11.2-28,ALAPA direta
+94,280/85R28,Radial,Radial métrico,mm,280,280,85,28,1187.2,3729.698798,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-28,Cálculo teórico
+95,340/85R24,Radial,Radial métrico,mm,340,340,85,24,1187.6,3730.955435,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-24,Cálculo teórico
+96,420/70R24,Radial,Radial métrico,mm,420,420,70,24,1197.6,3762.371362,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-24,Cálculo teórico
+97,11.2-28,Diagonal,Diagonal standard,pol,11.2,284.48,86.78993251,28,1205,3785.619148,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+98,11.2R28,Radial,Radial standard,pol,11.2,284.48,86.78993251,28,1205,3785.619148,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-28,Proxy dimensional
+99,13.6-24,Diagonal,Diagonal standard,pol,13.6,345.44,86.9036591,24,1210,3801.327111,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+100,13.6R24,Radial,Radial standard,pol,13.6,345.44,86.9036591,24,1210,3801.327111,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-24,Proxy dimensional
+101,360/70R28,Radial,Radial métrico,mm,360,360,70,28,1215.2,3817.663393,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-28,Cálculo teórico
+102,270/75R32,Radial,Radial métrico,mm,270,270,75,32,1217.8,3825.831534,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-24,Cálculo teórico
+103,9.5-32,Diagonal,Diagonal standard,pol,9.5,241.3,84.99792789,32,1223,3842.167815,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+104,9.5R32,Radial,Radial standard,pol,9.5,241.3,84.99792789,32,1223,3842.167815,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-32,Proxy dimensional
+105,480/65R24,Radial,Radial métrico,mm,480,480,65,24,1233.6,3875.468697,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-24,Cálculo teórico
+106,380/70R28,Radial,Radial métrico,mm,380,380,70,28,1243.2,3905.627987,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-28,Cálculo teórico
+107,14.9R24,Radial,Radial standard,pol,14.9,378.46,83.94546319,24,1245,3911.282854,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 14.9-24,ALAPA direta
+108,420/70R26,Radial,Radial métrico,mm,420,420,70,26,1248.4,3921.964269,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-26,Cálculo teórico
+109,230/95R32,Radial,Radial métrico,mm,230,230,95,32,1249.8,3926.362498,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-32,Cálculo teórico
+110,320/85R28,Radial,Radial métrico,mm,320,320,85,28,1255.2,3943.327099,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-28,Cálculo teórico
+111,380/85R24,Radial,Radial métrico,mm,380,380,85,24,1256,3945.840373,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 14.9-24,ALAPA direta
+112,420/65R28,Radial,Radial métrico,mm,420,420,65,28,1257.2,3949.610284,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-28,Cálculo teórico
+113,12.4-28,Diagonal,Diagonal standard,pol,12.4,314.96,87.12217424,28,1260,3958.406744,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+114,12.4R28,Radial,Radial standard,pol,12.4,314.96,87.12217424,28,1260,3958.406744,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-28,Proxy dimensional
+115,14.9-24,Diagonal,Diagonal standard,pol,14.9,378.46,86.58775036,24,1265,3974.114707,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+116,480/70R24,Radial,Radial métrico,mm,480,480,70,24,1281.6,4026.265145,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24,Cálculo teórico
+117,440/65R28,Radial,Radial métrico,mm,440,440,65,28,1283,4030.663375,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 13.6-28,ALAPA direta
+118,340/85R28,Radial,Radial métrico,mm,340,340,85,28,1289.2,4050.141249,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-28,Cálculo teórico
+119,13.6-28,Diagonal,Diagonal standard,pol,13.6,345.44,86.81681334,28,1311,4118.627969,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+120,13.6R28,Radial,Radial standard,pol,13.6,345.44,86.81681334,28,1311,4118.627969,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-28,Proxy dimensional
+121,540/65R24,Radial,Radial métrico,mm,540,540,65,24,1311.6,4120.512924,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24,Cálculo teórico
+122,290/95R30,Radial,Radial métrico,mm,290,290,95,30,1313,4124.911154,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-30,Cálculo teórico
+123,14.9-26,Diagonal,Diagonal standard,pol,14.9,378.46,86.61417323,26,1316,4134.335932,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+124,14.9R26,Radial,Radial standard,pol,14.9,378.46,86.61417323,26,1316,4134.335932,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-26,Proxy dimensional
+125,420/85R24,Radial,Radial métrico,mm,420,420,85,24,1323.6,4158.212036,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24,Cálculo teórico
+126,9.5-36,Diagonal,Diagonal standard,pol,9.5,241.3,84.99792789,36,1324.6,4161.353629,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+127,9.5R36,Radial,Radial standard,pol,9.5,241.3,84.99792789,36,1324.6,4161.353629,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-36,Proxy dimensional
+128,7.2-40,Diagonal,Diagonal standard,pol,7.2,182.88,85.00109361,40,1326.9,4168.579292,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+129,7.2R40,Radial,Radial standard,pol,7.2,182.88,85.00109361,40,1326.9,4168.579292,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 7.2-40,Proxy dimensional
+130,230/90R36,Radial,Radial métrico,mm,230,230,90,36,1328.4,4173.291681,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-24,Cálculo teórico
+131,480/70R26,Radial,Radial métrico,mm,480,480,70,26,1332.4,4185.858052,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-26,Cálculo teórico
+132,16.9-24,Diagonal,Diagonal standard,pol,16.9,429.26,84.26128687,24,1333,4187.743007,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+133,16.9R24,Radial,Radial standard,pol,16.9,429.26,84.26128687,24,1333,4187.743007,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-24,Proxy dimensional
+134,480/65R28,Radial,Radial métrico,mm,480,480,65,28,1335,4194.026193,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 14.9-28,ALAPA direta
+135,270/80R36,Radial,Radial métrico,mm,270,270,80,36,1346.4,4229.840349,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-28,Cálculo teórico
+136,12.4-32,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491999,32,1348.2,4235.495216,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+137,12.4R32,Radial,Radial standard,pol,12.4,314.96,84.99491999,32,1348.2,4235.495216,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-32,Proxy dimensional
+138,230/95R36,Radial,Radial métrico,mm,230,230,95,36,1351.4,4245.548312,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-36,Cálculo teórico
+139,380/85R28,Radial,Radial métrico,mm,380,380,85,28,1357.2,4263.769549,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-28,Cálculo teórico
+140,180/95R40,Radial,Radial métrico,mm,180,180,95,40,1358,4266.282824,Cálculo nominal teórico (explicit),Equivalência relacionada a 7.2-40,Cálculo teórico
+141,540/65R26,Radial,Radial métrico,mm,540,540,65,26,1362.4,4280.105831,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-26,Cálculo teórico
+142,14.9-28,Diagonal,Diagonal standard,pol,14.9,378.46,86.6405961,28,1367,4294.557157,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+143,14.9R28,Radial,Radial standard,pol,14.9,378.46,86.6405961,28,1367,4294.557157,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-28,Proxy dimensional
+144,480/70R28,Radial,Radial métrico,mm,480,480,70,28,1383.2,4345.450958,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-34,Cálculo teórico
+145,16.9-26,Diagonal,Diagonal standard,pol,16.9,429.26,84.28458277,26,1384,4347.964233,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+146,16.9R26,Radial,Radial standard,pol,16.9,429.26,84.28458277,26,1384,4347.964233,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-26,Proxy dimensional
+147,520/70R26,Radial,Radial métrico,mm,520,520,70,26,1388.4,4361.78724,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-26,Cálculo teórico
+148,11.2-36,Diagonal,Diagonal standard,pol,11.2,284.48,84.99718785,36,1398,4391.94653,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+149,11.2R36,Radial,Radial standard,pol,11.2,284.48,84.99718785,36,1398,4391.94653,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-36,Proxy dimensional
+150,12.4-34,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491999,34,1399,4395.088122,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+151,12.4R34,Radial,Radial standard,pol,12.4,314.96,84.99491999,34,1399,4395.088122,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-34,Proxy dimensional
+152,14.9-30,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237806,30,1405.4,4415.194315,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+153,14.9R30,Radial,Radial standard,pol,14.9,378.46,85.00237806,30,1405.4,4415.194315,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-30,Proxy dimensional
+154,320/85R34,Radial,Radial métrico,mm,320,320,85,34,1407.6,4422.105819,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-34,Cálculo teórico
+155,380/85R30,Radial,Radial métrico,mm,380,380,85,30,1408,4423.362456,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-30,Cálculo teórico
+156,540/65R28,Radial,Radial métrico,mm,540,540,65,28,1413,4439.07042,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 12.4-34,ALAPA direta
+157,290/95R34,Radial,Radial métrico,mm,290,290,95,34,1414.6,4444.096968,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-34,Cálculo teórico
+158,420/85R28,Radial,Radial métrico,mm,420,420,85,28,1425,4476.769531,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 16.9-28,ALAPA direta
+159,9.5-40,Diagonal,Diagonal standard,pol,9.5,241.3,84.99792789,40,1426.2,4480.539443,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+160,9.5R40,Radial,Radial standard,pol,9.5,241.3,84.99792789,40,1426.2,4480.539443,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 9.5-40,Proxy dimensional
+161,270/95R36,Radial,Radial métrico,mm,270,270,95,36,1427.4,4484.309354,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-36,Cálculo teórico
+162,16.9-28,Diagonal,Diagonal standard,pol,16.9,429.26,84.30787867,28,1435,4508.185458,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+163,16.9R28,Radial,Radial standard,pol,16.9,429.26,84.30787867,28,1435,4508.185458,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 16.9-28,ALAPA direta
+164,520/70R28,Radial,Radial métrico,mm,520,520,70,28,1439.2,4521.380147,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-28,Cálculo teórico
+165,460/85R26,Radial,Radial métrico,mm,460,460,85,26,1442,4530.176606,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-26,ALAPA direta
+166,18.4-26,Diagonal,Diagonal standard,pol,18.4,467.36,84.47449504,26,1450,4555.309348,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+167,18.4R26,Radial,Radial standard,pol,18.4,467.36,84.47449504,26,1450,4555.309348,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 18.4-26,ALAPA direta
+168,230/95R40,Radial,Radial métrico,mm,230,230,95,40,1453,4564.734126,Cálculo nominal teórico (explicit),Equivalência relacionada a 9.5-40,Cálculo teórico
+169,12.4-36,Diagonal,Diagonal standard,pol,12.4,314.96,87.2491745,36,1464,4599.291645,"ALAPA cap. 7, PDF p. 183",Medida diagonal da tabela-base,ALAPA direta
+170,12.4R36,Radial,Radial standard,pol,12.4,314.96,87.2491745,36,1464,4599.291645,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-36,Proxy dimensional
+171,540/65R30,Radial,Radial métrico,mm,540,540,65,30,1464,4599.291645,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 14.9-34,ALAPA direta
+172,380/80R34,Radial,Radial métrico,mm,380,380,80,34,1471.6,4623.167749,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-34,Cálculo teórico
+173,420/85R30,Radial,Radial métrico,mm,420,420,85,30,1476,4636.990757,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 16.9-30,ALAPA direta
+174,480/70R30,Radial,Radial métrico,mm,480,480,70,30,1478,4643.273942,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-30,ALAPA direta
+175,16.9-30,Diagonal,Diagonal standard,pol,16.9,429.26,84.21469506,30,1485,4665.265091,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+176,16.9R30,Radial,Radial standard,pol,16.9,429.26,84.21469506,30,1485,4665.265091,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 16.9-30,ALAPA direta
+177,480/65R34,Radial,Radial métrico,mm,480,480,65,34,1487.6,4673.433231,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-34,Cálculo teórico
+178,600/65R28,Radial,Radial métrico,mm,600,600,65,28,1491,4684.114647,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 14.9-34,ALAPA direta
+179,340/85R36,Radial,Radial métrico,mm,340,340,85,36,1492.4,4688.512876,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-36,Cálculo teórico
+180,420/75R34,Radial,Radial métrico,mm,420,420,75,34,1493.6,4692.282787,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-30,Cálculo teórico
+181,13.6-36,Diagonal,Diagonal standard,pol,13.6,345.44,84.99305234,36,1501.6,4717.415529,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+182,13.6R36,Radial,Radial standard,pol,13.6,345.44,84.99305234,36,1501.6,4717.415529,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-36,Proxy dimensional
+183,18.4-28,Diagonal,Diagonal standard,pol,18.4,467.36,84.99871619,28,1505.7,4730.296059,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+184,18.4R28,Radial,Radial standard,pol,18.4,467.36,84.99871619,28,1505.7,4730.296059,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-28,Proxy dimensional
+185,14.9-34,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237806,34,1507,4734.380129,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+186,14.9R34,Radial,Radial standard,pol,14.9,378.46,85.00237806,34,1507,4734.380129,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-34,Proxy dimensional
+187,IF320/85R36,Radial,IF radial métrico,mm,320,320,85,36,1509,4740.663314,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 12.4-36,ALAPA direta
+188,320/85R38,Radial,Radial métrico,mm,320,320,85,38,1509.2,4741.291633,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-38,Cálculo teórico
+189,380/85R34,Radial,Radial métrico,mm,380,380,85,34,1509.6,4742.54827,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-34,Cálculo teórico
+190,12.4-38,Diagonal,Diagonal standard,pol,12.4,314.96,87.12217424,38,1514,4756.371278,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+191,12.4R38,Radial,Radial standard,pol,12.4,314.96,87.12217424,38,1514,4756.371278,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-38,Proxy dimensional
+192,210/95R44,Radial,Radial métrico,mm,210,210,95,44,1516.6,4764.539418,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-30,Cálculo teórico
+193,420/90R30,Radial,Radial métrico,mm,420,420,90,30,1518,4768.937648,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 16.9-30,ALAPA direta
+194,620/70R26,Radial,Radial métrico,mm,620,620,70,26,1528.4,4801.610212,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-30,Cálculo teórico
+195,600/65R30,Radial,Radial métrico,mm,600,600,65,30,1542,4844.335872,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-30,Cálculo teórico
+196,IF340/85R38,Radial,IF radial métrico,mm,340,340,85,38,1543,4847.477464,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 13.6-38,ALAPA direta
+197,340/85R38,Radial,Radial métrico,mm,340,340,85,38,1543.2,4848.105783,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-38,Cálculo teórico
+198,460/85R30,Radial,Radial métrico,mm,460,460,85,30,1544,4850.619057,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-30,ALAPA direta
+199,600/70R28,Radial,Radial métrico,mm,600,600,70,28,1551,4872.610206,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 18.4-30,ALAPA direta
+200,18.4-30,Diagonal,Diagonal standard,pol,18.4,467.36,84.5172886,30,1552,4875.751798,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+201,18.4R30,Radial,Radial standard,pol,18.4,467.36,84.5172886,30,1552,4875.751798,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 18.4-30,ALAPA direta
+202,230/95R44,Radial,Radial métrico,mm,230,230,95,44,1554.6,4883.919939,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34,Cálculo teórico
+203,13.6-38,Diagonal,Diagonal standard,pol,13.6,345.44,86.81681334,38,1565,4916.592503,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+204,13.6R38,Radial,Radial standard,pol,13.6,345.44,86.81681334,38,1565,4916.592503,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-38,Proxy dimensional
+205,540/65R34,Radial,Radial métrico,mm,540,540,65,34,1565.6,4918.477458,Cálculo nominal teórico (explicit),Equivalência relacionada a 15.5-38,Cálculo teórico
+206,15.5-38,Diagonal,Diagonal standard,pol,15.5,393.7,76.68275337,38,1569,4929.158873,"ALAPA cap. 7, PDF p. 184",Medida diagonal da tabela-base,ALAPA direta
+207,15.5R38,Radial,Radial standard,pol,15.5,393.7,76.68275337,38,1569,4929.158873,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 15.5-38,Proxy dimensional
+208,280/90R42,Radial,Radial métrico,mm,280,280,90,42,1570.8,4934.81374,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-48,Cálculo teórico
+209,380/80R38,Radial,Radial métrico,mm,380,380,80,38,1573,4941.725244,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 13.6-38,ALAPA direta
+210,IF380/80R38,Radial,IF radial métrico,mm,380,380,80,38,1573,4941.725244,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 13.6-38,ALAPA direta
+211,420/85R34,Radial,Radial métrico,mm,420,420,85,34,1577.6,4956.17657,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34,Cálculo teórico
+212,320/80R42,Radial,Radial métrico,mm,320,320,80,42,1578.8,4959.946481,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-42,Cálculo teórico
+213,480/70R34,Radial,Radial métrico,mm,480,480,70,34,1580,4963.716393,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-34,ALAPA direta
+214,600/60R34,Radial,Radial métrico,mm,600,600,60,34,1583.6,4975.026126,Cálculo nominal teórico (explicit),Equivalência relacionada a 23.1-34,Cálculo teórico
+215,16.9-34,Diagonal,Diagonal standard,pol,16.9,429.26,84.26128687,34,1587,4985.707541,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+216,16.9R34,Radial,Radial standard,pol,16.9,429.26,84.26128687,34,1587,4985.707541,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-34,Proxy dimensional
+217,620/75R26,Radial,Radial métrico,mm,620,620,75,26,1590,4995.132319,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-30,ALAPA direta
+218,600/65R32,Radial,Radial métrico,mm,600,600,65,32,1592.8,5003.928779,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34,Cálculo teórico
+219,600/70R30,Radial,Radial métrico,mm,600,600,70,30,1602,5032.831431,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-34,ALAPA direta
+220,12.4-42,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491999,42,1602.2,5033.45975,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+221,12.4R42,Radial,Radial standard,pol,12.4,314.96,84.99491999,42,1602.2,5033.45975,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-42,Proxy dimensional
+222,23.1-26,Diagonal,Diagonal standard,pol,23.1,586.74,80.49561987,26,1605,5042.256209,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base,ALAPA direta
+223,23.1R26,Radial,Radial standard,pol,23.1,586.74,80.49561987,26,1605,5042.256209,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-26,Proxy dimensional
+224,14.9-38,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237806,38,1608.6,5053.565943,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+225,14.9R38,Radial,Radial standard,pol,14.9,378.46,85.00237806,38,1608.6,5053.565943,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-38,Proxy dimensional
+226,380/85R38,Radial,Radial métrico,mm,380,380,85,38,1611.2,5061.734083,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-38,Cálculo teórico
+227,710/60R30,Radial,Radial métrico,mm,710,710,60,30,1614,5070.530543,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34,Cálculo teórico
+228,1000/50R25,Radial,Radial métrico,mm,1000,1000,50,25,1635,5136.503989,Cálculo nominal teórico (explicit),Equivalência relacionada a 66x43.00-25,Cálculo teórico
+229,750/65R26,Radial,Radial métrico,mm,750,750,65,26,1636,5139.645581,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 28L-26,ALAPA direta
+230,480/70R38,Radial,Radial métrico,mm,480,480,70,38,1637.2,5143.415492,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-38,Cálculo teórico
+231,520/70R34,Radial,Radial métrico,mm,520,520,70,34,1640,5152.211952,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 16.9-34,ALAPA direta
+232,IF320/90R42,Radial,IF radial métrico,mm,320,320,90,42,1643,5161.63673,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 12.4-42,ALAPA direta
+233,600/65R34,Radial,Radial métrico,mm,600,600,65,34,1644,5164.778323,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 23.1-34,ALAPA direta
+234,460/85R34,Radial,Radial métrico,mm,460,460,85,34,1646,5171.061508,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-34,ALAPA direta
+235,270/90R46,Radial,Radial métrico,mm,270,270,90,46,1654.4,5197.450886,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-38,Cálculo teórico
+236,18.4-34,Diagonal,Diagonal standard,pol,18.4,467.36,84.88103389,34,1657,5205.619027,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+237,18.4R34,Radial,Radial standard,pol,18.4,467.36,84.88103389,34,1657,5205.619027,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-34,Proxy dimensional
+238,540/65R38,Radial,Radial métrico,mm,540,540,65,38,1667,5237.034954,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 16.9-38,ALAPA direta
+239,66x43.00-25,Diagonal,Flutuação diagonal,pol,43,1092.2,47.6744186,25,1676.4,5266.565924,"Cálculo nominal teórico (flotation, relação OD marcada)",Medida diagonal da tabela-base,Cálculo teórico
+240,66x43.00R25,Radial,Flutuação radial,pol,43,1092.2,47.6744186,25,1676.4,5266.565924,"Cálculo nominal teórico (flotation, relação OD marcada)",Equivalência relacionada a 66x43.00-25; classificação e dimensões completadas na auditoria v1.1,Cálculo teórico
+241,480/75R38,Radial,Radial métrico,mm,480,480,75,38,1685.2,5294.21194,Cálculo nominal teórico (explicit),Equivalência relacionada a 15.5-38,Cálculo teórico
+242,620/75R30,Radial,Radial métrico,mm,620,620,75,30,1692,5315.57477,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-34,Cálculo teórico
+243,520/70R38,Radial,Radial métrico,mm,520,520,70,38,1693.2,5319.344681,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38,Cálculo teórico
+244,16.9-38,Diagonal,Diagonal standard,pol,16.9,429.26,84.99510786,38,1694.9,5324.685389,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+245,16.9R38,Radial,Radial standard,pol,16.9,429.26,84.99510786,38,1694.9,5324.685389,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-38,Proxy dimensional
+246,11.2-48,Diagonal,Diagonal standard,pol,11.2,284.48,84.99718785,48,1702.8,5349.503971,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+247,11.2R48,Radial,Radial standard,pol,11.2,284.48,84.99718785,48,1702.8,5349.503971,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-48,Proxy dimensional
+248,600/70R34,Radial,Radial métrico,mm,600,600,70,34,1703.6,5352.017245,Cálculo nominal teórico (explicit),Equivalência relacionada a 16.9-38,Cálculo teórico
+249,12.4-46,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491999,46,1703.8,5352.645563,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+250,12.4R46,Radial,Radial standard,pol,12.4,314.96,84.99491999,46,1703.8,5352.645563,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-46,Proxy dimensional
+251,23.1-30,Diagonal,Diagonal standard,pol,23.1,586.74,80.52970651,30,1707,5362.69866,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base,ALAPA direta
+252,23.1R30,Radial,Radial standard,pol,23.1,586.74,80.52970651,30,1707,5362.69866,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-30,Proxy dimensional
+253,23.1-28,Diagonal,Diagonal standard,pol,23.1,586.74,85.0035791,28,1708.7,5368.039367,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+254,23.1R28,Radial,Radial standard,pol,23.1,586.74,85.0035791,28,1708.7,5368.039367,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-28,Proxy dimensional
+255,710/60R34,Radial,Radial métrico,mm,710,710,60,34,1715.6,5389.716356,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38,Cálculo teórico
+256,270/95R48,Radial,Radial métrico,mm,270,270,95,48,1732.2,5441.866795,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-48,Cálculo teórico
+257,480/80R38,Radial,Radial métrico,mm,480,480,80,38,1733.2,5445.008387,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38,Cálculo teórico
+258,IF320/90R46,Radial,IF radial métrico,mm,320,320,90,46,1744,5478.937588,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 12.4-46,ALAPA direta
+259,600/65R38,Radial,Radial métrico,mm,600,600,65,38,1745,5482.079181,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 18.4-38,ALAPA direta
+260,340/85R46,Radial,Radial métrico,mm,340,340,85,46,1746.4,5486.47741,Cálculo nominal teórico (explicit),Equivalência relacionada a 13.6-46,Cálculo teórico
+261,460/85R38,Radial,Radial métrico,mm,460,460,85,38,1747.2,5488.990684,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-38,Cálculo teórico
+262,18.4-38,Diagonal,Diagonal standard,pol,18.4,467.36,84.49589182,38,1755,5513.495107,"ALAPA cap. 7, PDF p. 185",Medida diagonal da tabela-base,ALAPA direta
+263,18.4R38,Radial,Radial standard,pol,18.4,467.36,84.49589182,38,1755,5513.495107,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-38,Proxy dimensional
+264,13.6-46,Diagonal,Diagonal standard,pol,13.6,345.44,84.99305234,46,1755.6,5515.380063,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+265,13.6R46,Radial,Radial standard,pol,13.6,345.44,84.99305234,46,1755.6,5515.380063,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 13.6-46,Proxy dimensional
+266,580/70R38,Radial,Radial métrico,mm,580,580,70,38,1777.2,5583.238464,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-38,Cálculo teórico
+267,650/75R32,Radial,Radial métrico,mm,650,650,75,32,1789,5620.309257,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 18.4-38,ALAPA direta
+268,620/75R34,Radial,Radial métrico,mm,620,620,75,34,1793.6,5634.760583,Cálculo nominal teórico (explicit),Equivalência relacionada a 23.1-34,Cálculo teórico
+269,28L-26,Diagonal,Diagonal L,pol,28,711.2,79.99859393,26,1798.3,5649.526069,"Cálculo nominal teórico (standard_L, relação 80.0)",Medida diagonal da tabela-base,Cálculo teórico
+270,28LR26,Radial,Radial standard L,pol,28,711.2,79.99859393,26,1798.3,5649.526069,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 28L-26,Proxy dimensional
+271,24.1-30,Diagonal,Diagonal standard,pol,24.1,612.14,84.99689613,30,1802.6,5663.034917,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+272,24.1R30,Radial,Radial standard,pol,24.1,612.14,84.99689613,30,1802.6,5663.034917,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.1-30,Proxy dimensional
+273,24.5-32,Diagonal,Diagonal standard,pol,24.5,622.3,79.55969789,32,1803,5664.291554,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base,ALAPA direta
+274,24.5R32,Radial,Radial standard,pol,24.5,622.3,79.55969789,32,1803,5664.291554,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-32,Proxy dimensional
+275,12.4-50,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491999,50,1805.4,5671.831377,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+276,12.4R50,Radial,Radial standard,pol,12.4,314.96,84.99491999,50,1805.4,5671.831377,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-50,Proxy dimensional
+277,650/65R38,Radial,Radial métrico,mm,650,650,65,38,1811,5689.424296,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 20.8-38,ALAPA direta
+278,14.9-46,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237806,46,1811.8,5691.93757,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+279,14.9R46,Radial,Radial standard,pol,14.9,378.46,85.00237806,46,1811.8,5691.93757,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-46,Proxy dimensional
+280,380/85R46,Radial,Radial métrico,mm,380,380,85,46,1814.4,5700.105711,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-46,Cálculo teórico
+281,680/70R34,Radial,Radial métrico,mm,680,680,70,34,1815.6,5703.875622,Cálculo nominal teórico (explicit),Equivalência relacionada a 24.5-32,Cálculo teórico
+282,20.8-38,Diagonal,Diagonal standard,pol,20.8,528.32,82.22289522,38,1834,5761.680927,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base,ALAPA direta
+283,20.8R38,Radial,Radial standard,pol,20.8,528.32,82.22289522,38,1834,5761.680927,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 20.8-38,ALAPA direta
+284,480/80R42,Radial,Radial métrico,mm,480,480,80,42,1834.8,5764.194201,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-42,Cálculo teórico
+285,650/75R34,Radial,Radial métrico,mm,650,650,75,34,1838.6,5776.132253,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-38,Cálculo teórico
+286,420/80R46,Radial,Radial métrico,mm,420,420,80,46,1840.4,5781.78712,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-46,Cálculo teórico
+287,320/90R50,Radial,Radial métrico,mm,320,320,90,50,1846,5799.380039,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-50,Cálculo teórico
+288,250/95R54,Radial,Radial métrico,mm,250,250,95,54,1846.6,5801.264994,Cálculo nominal teórico (explicit),Equivalência relacionada a 11.2-54,Cálculo teórico
+289,600/65R42,Radial,Radial métrico,mm,600,600,65,42,1846.8,5801.893313,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-42,Cálculo teórico
+290,520/85R38,Radial,Radial métrico,mm,520,520,85,38,1849,5808.804816,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 20.8-38,ALAPA direta
+291,380/90R46,Radial,Radial métrico,mm,380,380,90,46,1852,5818.229594,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 14.9-46,ALAPA direta
+292,IF380/90R46,Radial,IF radial métrico,mm,380,380,90,46,1852,5818.229594,"ALAPA cap. 7, PDF p. 200",Equivalência relacionada a 14.9-46,ALAPA direta
+293,VF380/90R46,Radial,VF radial métrico,mm,380,380,90,46,1852,5818.229594,"ALAPA cap. 7 (medida base), PDF p. 192",Equivalência relacionada a 14.9-46,ALAPA direta
+294,800/65R32,Radial,Radial métrico,mm,800,800,65,32,1853,5821.371187,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 30.5L-32,ALAPA direta
+295,73x44.00-32,Diagonal,Flutuação diagonal,pol,44,1117.6,46.59090909,32,1854.2,5825.141098,"Cálculo nominal teórico (flotation, relação OD marcada)",Medida diagonal da tabela-base,Cálculo teórico
+296,73x44.00R32,Radial,Flutuação radial,pol,44,1117.6,46.59090909,32,1854.2,5825.141098,"Cálculo nominal teórico (flotation, relação OD marcada)",Equivalência relacionada a 73x44.00-32; classificação e dimensões completadas na auditoria v1.1,Cálculo teórico
+297,11.2-54,Diagonal,Diagonal standard,pol,11.2,284.48,84.99718785,54,1855.2,5828.282691,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+298,11.2R54,Radial,Radial standard,pol,11.2,284.48,84.99718785,54,1855.2,5828.282691,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 11.2-54,Proxy dimensional
+299,23.1-34,Diagonal,Diagonal standard,pol,23.1,586.74,85.0035791,34,1861.1,5846.818088,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+300,23.1R34,Radial,Radial standard,pol,23.1,586.74,85.0035791,34,1861.1,5846.818088,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 23.1-34,Proxy dimensional
+301,18.4-42,Diagonal,Diagonal standard,pol,18.4,467.36,84.99871619,42,1861.3,5847.446406,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+302,18.4R42,Radial,Radial standard,pol,18.4,467.36,84.99871619,42,1861.3,5847.446406,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-42,Proxy dimensional
+303,1050/50R32,Radial,Radial métrico,mm,1050,1050,50,32,1862.8,5852.158795,Cálculo nominal teórico (explicit),Equivalência relacionada a 73x44.00-32,Cálculo teórico
+304,28.1-26,Diagonal,Diagonal standard,pol,28.1,713.74,85.00294225,26,1873.8,5886.716314,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+305,28.1R26,Radial,Radial standard,pol,28.1,713.74,85.00294225,26,1873.8,5886.716314,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 28.1-26,Proxy dimensional
+306,580/70R42,Radial,Radial métrico,mm,580,580,70,42,1878.8,5902.424278,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-42,Cálculo teórico
+307,30.5L-32,Diagonal,Diagonal L,pol,30.5,774.7,68.81373435,32,1879,5903.052596,"ALAPA cap. 7, PDF p. 197",Medida diagonal da tabela-base,ALAPA direta
+308,30.5LR32,Radial,Radial standard L,pol,30.5,774.7,68.81373435,32,1879,5903.052596,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 30.5L-32,Proxy dimensional
+309,270/95R54,Radial,Radial métrico,mm,270,270,95,54,1884.6,5920.645515,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-42,Cálculo teórico
+310,900/60R32,Radial,Radial métrico,mm,900,900,60,32,1893,5947.034893,"ALAPA cap. 7, PDF p. 189",Equivalência relacionada a 20.8-42,ALAPA direta
+311,16.9-46,Diagonal,Diagonal standard,pol,16.9,429.26,84.99510786,46,1898.1,5963.057016,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+312,16.9R46,Radial,Radial standard,pol,16.9,429.26,84.99510786,46,1898.1,5963.057016,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 16.9-46,Proxy dimensional
+313,12.4-54,Diagonal,Diagonal standard,pol,12.4,314.96,84.99491999,54,1907,5991.01719,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+314,12.4R54,Radial,Radial standard,pol,12.4,314.96,84.99491999,54,1907,5991.01719,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 12.4-54,Proxy dimensional
+315,650/65R42,Radial,Radial métrico,mm,650,650,65,42,1911.8,6006.096835,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-42,Cálculo teórico
+316,14.9-50,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237806,50,1913.4,6011.123383,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+317,14.9R50,Radial,Radial standard,pol,14.9,378.46,85.00237806,50,1913.4,6011.123383,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-50,Proxy dimensional
+318,20.8-42,Diagonal,Diagonal standard,pol,20.8,528.32,82.16611145,42,1935,6078.981785,"ALAPA cap. 7, PDF p. 186",Medida diagonal da tabela-base,ALAPA direta
+319,20.8R42,Radial,Radial standard,pol,20.8,528.32,82.16611145,42,1935,6078.981785,"ALAPA cap. 7, PDF p. 188",Equivalência relacionada a 20.8-42,ALAPA direta
+320,620/70R42,Radial,Radial métrico,mm,620,620,70,42,1935,6078.981785,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 20.8-42,ALAPA direta
+321,480/80R46,Radial,Radial métrico,mm,480,480,80,46,1936.4,6083.380014,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-46,Cálculo teórico
+322,320/90R54,Radial,Radial métrico,mm,320,320,90,54,1947.6,6118.565852,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-54,Cálculo teórico
+323,520/85R42,Radial,Radial métrico,mm,520,520,85,42,1951,6129.247267,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 18.4-42,ALAPA direta
+324,380/90R50,Radial,Radial métrico,mm,380,380,90,50,1954,6138.672045,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-50,Cálculo teórico
+325,710/70R38,Radial,Radial métrico,mm,710,710,70,38,1959,6154.380008,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 20.8-42,ALAPA direta
+326,18.4-46,Diagonal,Diagonal standard,pol,18.4,467.36,84.99871619,46,1962.9,6166.63222,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+327,18.4R46,Radial,Radial standard,pol,18.4,467.36,84.99871619,46,1962.9,6166.63222,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-46,Proxy dimensional
+328,35.5L-32,Diagonal,Diagonal L,pol,35.5,901.7,66.44116669,32,2011,6317.742826,"ALAPA cap. 7, PDF p. 197",Medida diagonal da tabela-base,ALAPA direta
+329,35.5LR32,Radial,Radial standard L,pol,35.5,901.7,66.44116669,32,2011,6317.742826,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 35.5L-32,Proxy dimensional
+330,14.9-54,Diagonal,Diagonal standard,pol,14.9,378.46,85.00237806,54,2015,6330.309197,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+331,14.9R54,Radial,Radial standard,pol,14.9,378.46,85.00237806,54,2015,6330.309197,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 14.9-54,Proxy dimensional
+332,24.5-38,Diagonal,Diagonal standard,pol,24.5,622.3,84.99919653,38,2023.1,6355.756097,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+333,24.5R38,Radial,Radial standard,pol,24.5,622.3,84.99919653,38,2023.1,6355.756097,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-38,Proxy dimensional
+334,620/70R46,Radial,Radial métrico,mm,620,620,70,46,2036.4,6397.53928,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-46,Cálculo teórico
+335,480/80R50,Radial,Radial métrico,mm,480,480,80,50,2038,6402.565828,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-50,Cálculo teórico
+336,320/105R54,Radial,Radial métrico,mm,320,320,105,54,2043.6,6420.158747,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-54,Cálculo teórico
+337,520/85R46,Radial,Radial métrico,mm,520,520,85,46,2052.4,6447.804762,Cálculo nominal teórico (explicit),Equivalência relacionada a 20.8-46,Cálculo teórico
+338,380/90R54,Radial,Radial métrico,mm,380,380,90,54,2055.6,6457.857859,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-54,Cálculo teórico
+339,710/70R42,Radial,Radial métrico,mm,710,710,70,42,2061,6474.822459,"ALAPA cap. 7, PDF p. 190",Equivalência relacionada a 20.8-46,ALAPA direta
+340,18.4-50,Diagonal,Diagonal standard,pol,18.4,467.36,84.99871619,50,2064.5,6485.818033,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+341,18.4R50,Radial,Radial standard,pol,18.4,467.36,84.99871619,50,2064.5,6485.818033,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 18.4-50,Proxy dimensional
+342,20.8-46,Diagonal,Diagonal standard,pol,20.8,528.32,84.99583586,46,2066.5,6492.101219,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+343,20.8R46,Radial,Radial standard,pol,20.8,528.32,84.99583586,46,2066.5,6492.101219,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 20.8-46,Proxy dimensional
+344,380/105R50,Radial,Radial métrico,mm,380,380,105,50,2068,6496.813608,Cálculo nominal teórico (explicit),Equivalência relacionada a 14.9-50,Cálculo teórico
+345,650/85R38,Radial,Radial métrico,mm,650,650,85,38,2071,6506.238386,"ALAPA cap. 7, PDF p. 192",Equivalência relacionada a 20.8-42,ALAPA direta
+346,900/70R32,Radial,Radial métrico,mm,900,900,70,32,2072.8,6511.893252,Cálculo nominal teórico (explicit),Equivalência relacionada a 35.5L-32,Cálculo teórico
+347,800/70R38,Radial,Radial métrico,mm,800,800,70,38,2085,6550.220683,"ALAPA cap. 7, PDF p. 191",Equivalência relacionada a 30.5L-38,ALAPA direta
+348,IF800/70R38,Radial,IF radial métrico,mm,800,800,70,38,2085,6550.220683,"ALAPA cap. 7, PDF p. 201",Equivalência relacionada a 30.5L-38,ALAPA direta
+349,24.5-42,Diagonal,Diagonal standard,pol,24.5,622.3,84.99919653,42,2124.7,6674.941911,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+350,24.5R42,Radial,Radial standard,pol,24.5,622.3,84.99919653,42,2124.7,6674.941911,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-42,Proxy dimensional
+351,710/75R42,Radial,Radial métrico,mm,710,710,75,42,2131.8,6697.247219,Cálculo nominal teórico (explicit),Equivalência relacionada a 28.1-42,Cálculo teórico
+352,900/75R32,Radial,Radial métrico,mm,900,900,75,32,2162.8,6794.636591,Cálculo nominal teórico (explicit),Equivalência relacionada a 35.5L-32,Cálculo teórico
+353,28.1-38,Diagonal,Diagonal standard,pol,28.1,713.74,85.00294225,38,2178.6,6844.273755,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+354,480/95R50,Radial,Radial métrico,mm,480,480,95,50,2182,6854.95517,Cálculo nominal teórico (explicit),Equivalência relacionada a 18.4-50,Cálculo teórico
+355,30.5L-38,Diagonal,Diagonal L,pol,30.5,774.7,79.99870918,38,2204.7,6926.269323,"Cálculo nominal teórico (standard_L, relação 80.0)",Medida diagonal da tabela-base,Cálculo teórico
+356,30.5LR38,Radial,Radial standard L,pol,30.5,774.7,79.99870918,38,2204.7,6926.269323,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 30.5L-38,Proxy dimensional
+357,24.5-46,Diagonal,Diagonal standard,pol,24.5,622.3,84.99919653,46,2226.3,6994.127725,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+358,24.5R46,Radial,Radial standard,pol,24.5,622.3,84.99919653,46,2226.3,6994.127725,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 24.5-46,Proxy dimensional
+359,800/80R38,Radial,Radial métrico,mm,800,800,80,38,2245.2,7053.503826,Cálculo nominal teórico (explicit),Equivalência relacionada a 30.5L-32,Cálculo teórico
+360,800/75R42,Radial,Radial métrico,mm,800,800,75,42,2266.8,7121.362227,Cálculo nominal teórico (explicit),Equivalência relacionada a 30.5L-32,Cálculo teórico
+361,28.1-42,Diagonal,Diagonal standard,pol,28.1,713.74,85.00294225,42,2280.2,7163.459569,"Cálculo nominal teórico (standard, relação 85.0)",Medida diagonal da tabela-base,Cálculo teórico
+362,28.1R42,Radial,Radial standard,pol,28.1,713.74,85.00294225,42,2280.2,7163.459569,Proxy: mesmo diâmetro nominal da medida diagonal de referência,Equivalência relacionada a 28.1-42,Proxy dimensional
+363,480/95R54,Radial,Radial métrico,mm,480,480,95,54,2283.6,7174.140984,Cálculo nominal teórico (explicit),Equivalência relacionada a 12.4-54,Cálculo teórico
+364,850/80R38,Radial,Radial métrico,mm,850,850,80,38,2325.2,7304.831238,Cálculo nominal teórico (explicit),Equivalência relacionada a 30.5L-38,Cálculo teórico
